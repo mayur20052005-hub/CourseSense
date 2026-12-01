@@ -1,4 +1,0 @@
-streamlit
-plotly
-scikit-learn
-requests
