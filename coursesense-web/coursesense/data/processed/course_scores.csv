@@ -1,0 +1,6 @@
+run_date,slug,course,student_demand,job_demand,colleges,gap,priority,verdict,mae,rmse,quality_score
+2026-12-02,data_analytics,"B.Sc. in Data Science, Statistics and Business Analytics",72.5,,18,82,75.6,Emerging: watch,7.11,8.63,98.0
+2026-12-02,climate_tech,"B.Tech / M.Tech in Climate Technology, Energy Storage and Carbon Management",5.3,,3,97,35.9,Emerging: watch,8.79,10.9,100.0
+2026-12-02,quantum,"M.Tech / M.S. in Quantum Computing, Quantum Information and Cryptography",5.3,,6,94,34.9,Emerging: watch,14.64,19.43,99.0
+2026-12-02,cybersecurity,"B.Tech in Cybersecurity, Digital Forensics and AI Security",29.5,,85,15,24.7,Crowded: specialise,7.7,9.75,100.0
+2026-12-02,digital_marketing,"BBA / MBA in Digital Marketing, MarTech Attribution and E-Commerce",5.3,,42,58,22.9,Emerging: watch,4.34,4.67,100.0

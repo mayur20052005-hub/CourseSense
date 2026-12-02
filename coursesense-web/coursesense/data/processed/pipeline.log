@@ -1,0 +1,431 @@
+2026-12-01 09:20:13,249 INFO === CourseSense pipeline started ===
+2026-12-01 09:20:13,249 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-01 09:20:13,251 INFO Created C:\Users\AIMS-LAB2-PC12\Downloads\coursesense-web\coursesense\data\raw\colleges.csv with approximate counts. Check and edit them.
+2026-12-01 09:20:13,403 INFO Chain [1] start processing
+2026-12-01 09:20:13,772 INFO Chain [1] done processing
+2026-12-01 09:20:13,838 INFO Chain [1] start processing
+2026-12-01 09:20:14,030 INFO Chain [1] done processing
+2026-12-01 09:20:14,064 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 09:20:14,064 INFO cybersecurity: MAE 16.8 RMSE 21.5 priority 71.7 (Crowded: specialise)
+2026-12-01 09:20:14,065 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 09:20:14,065 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 09:20:14,082 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 09:20:14,082 INFO === Pipeline finished ===
+2026-12-01 10:38:49,939 INFO === CourseSense pipeline started ===
+2026-12-01 10:38:49,939 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-01 10:38:50,102 INFO Chain [1] start processing
+2026-12-01 10:38:50,501 INFO Chain [1] done processing
+2026-12-01 10:38:50,575 INFO Chain [1] start processing
+2026-12-01 10:38:50,754 INFO Chain [1] done processing
+2026-12-01 10:38:50,792 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 10:38:50,792 INFO cybersecurity: MAE 16.8 RMSE 21.5 priority 71.7 (Crowded: specialise)
+2026-12-01 10:38:50,793 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 10:38:50,793 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 10:38:50,806 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 10:38:50,807 INFO === Pipeline finished ===
+2026-12-01 10:51:08,431 INFO === CourseSense ML pipeline started ===
+2026-12-01 10:51:08,644 INFO Chain [1] start processing
+2026-12-01 10:51:08,646 ERROR cybersecurity failed: Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+
+2026-12-01 10:51:08,646 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 10:51:08,646 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 10:51:08,647 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 10:51:08,647 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 10:51:08,647 ERROR No course finished. Nothing saved.
+2026-12-01 10:51:33,344 INFO === CourseSense ML pipeline started ===
+2026-12-01 10:51:33,512 INFO Chain [1] start processing
+2026-12-01 10:51:33,513 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:51:33,583 INFO Chain [1] start processing
+2026-12-01 10:51:33,585 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:51:33,593 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 10:51:33,594 INFO cybersecurity: Quality 94.0 | Best=Prophet | MAE 19.6 RMSE 22.3 | Priority 71.7 (Crowded: specialise)
+2026-12-01 10:51:33,594 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 10:51:33,594 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 10:51:33,594 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 10:51:33,594 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 10:51:49,362 INFO === CourseSense ML pipeline started ===
+2026-12-01 10:51:49,523 INFO Chain [1] start processing
+2026-12-01 10:51:49,525 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:51:49,587 INFO Chain [1] start processing
+2026-12-01 10:51:49,588 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:51:49,595 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 10:51:49,595 INFO cybersecurity: Quality 94.0 | Best=Prophet | MAE 19.6 RMSE 22.3 | Priority 71.7 (Crowded: specialise)
+2026-12-01 10:51:49,596 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 10:51:49,596 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 10:51:49,596 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 10:51:49,596 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 10:51:49,605 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 10:51:49,605 INFO === Pipeline finished ===
+2026-12-01 10:52:08,664 INFO === CourseSense ML pipeline started ===
+2026-12-01 10:52:08,822 INFO Chain [1] start processing
+2026-12-01 10:52:08,824 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:52:08,886 INFO Chain [1] start processing
+2026-12-01 10:52:08,887 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 10:52:08,895 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 10:52:08,896 INFO cybersecurity: Quality 95.0 | Best=Prophet | MAE 19.1 RMSE 22.0 | Priority 71.7 (Crowded: specialise)
+2026-12-01 10:52:08,896 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 10:52:08,896 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 10:52:08,896 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 10:52:08,896 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 10:52:08,906 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 10:52:08,907 INFO === Pipeline finished ===
+2026-12-01 11:04:58,615 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:04:59,173 WARNING Google Trends fetch attempt 1 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:01,600 WARNING Google Trends fetch attempt 2 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:06,038 WARNING Google Trends fetch attempt 1 (cybersecurity, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:08,449 WARNING Google Trends fetch attempt 2 (cybersecurity, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:12,450 INFO Using local Google Trends CSV cybersecurity.csv for cybersecurity
+2026-12-01 11:05:13,059 WARNING Google Trends fetch attempt 1 (data_analytics, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:15,495 WARNING Google Trends fetch attempt 2 (data_analytics, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:19,925 WARNING Google Trends fetch attempt 1 (data_analytics, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:05:42,153 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:05:42,402 INFO Chain [1] start processing
+2026-12-01 11:05:42,551 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:05:43,985 INFO Chain [1] start processing
+2026-12-01 11:05:43,987 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:05:43,997 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:05:43,998 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 19.2 RMSE 21.1 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:05:43,998 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 11:05:43,998 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 11:05:43,998 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 11:05:43,998 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 11:05:44,010 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:05:44,010 INFO === Pipeline finished ===
+2026-12-01 11:06:28,758 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:06:29,241 WARNING Google Trends fetch attempt 1 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:31,663 WARNING Google Trends fetch attempt 2 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:36,092 WARNING Google Trends fetch attempt 1 (cybersecurity, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:38,553 WARNING Google Trends fetch attempt 2 (cybersecurity, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:42,553 INFO Using local Google Trends CSV cybersecurity.csv for cybersecurity
+2026-12-01 11:06:43,489 WARNING Google Trends fetch attempt 1 (data_analytics, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:45,934 WARNING Google Trends fetch attempt 2 (data_analytics, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:50,342 WARNING Google Trends fetch attempt 1 (data_analytics, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:52,776 WARNING Google Trends fetch attempt 2 (data_analytics, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:06:56,777 WARNING No Google Trends data available for data_analytics (data_analytics.csv)
+2026-12-01 11:06:57,725 WARNING Google Trends fetch attempt 1 (digital_marketing, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:07:00,148 WARNING Google Trends fetch attempt 2 (digital_marketing, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:07:04,584 WARNING Google Trends fetch attempt 1 (digital_marketing, IN) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:08:30,723 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:08:30,937 INFO Chain [1] start processing
+2026-12-01 11:08:30,939 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:08:31,732 INFO Chain [1] start processing
+2026-12-01 11:08:31,734 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:08:31,744 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:08:31,745 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 19.2 RMSE 21.1 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:08:31,745 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 11:08:31,745 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 11:08:31,745 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 11:08:31,745 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 11:08:31,756 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:08:31,756 INFO === Pipeline finished ===
+2026-12-01 11:08:47,644 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:08:48,131 WARNING Google Trends fetch attempt 1 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:08:50,579 WARNING Google Trends fetch attempt 2 (cybersecurity, IN-MH) failed: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+2026-12-01 11:10:04,041 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:10:04,238 INFO Chain [1] start processing
+2026-12-01 11:10:04,240 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:10:04,972 INFO Chain [1] start processing
+2026-12-01 11:10:04,974 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:10:04,983 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:10:04,983 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 19.2 RMSE 21.1 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:10:04,983 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 11:10:04,984 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 11:10:04,984 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 11:10:04,984 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 11:10:04,993 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:10:04,994 INFO === Pipeline finished ===
+2026-12-01 11:11:29,585 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:11:32,001 WARNING Google Trends fetch attempt 1 (cybersecurity, IN-MH) failed: 429 Client Error: unknown for url: https://trends.google.com/trends/api/widgetdata/multiline?hl=en-IN&tz=-330&req=%7B%22time%22%3A+%222021-12-01+2026-12-01%22%2C+%22resolution%22%3A+%22WEEK%22%2C+%22locale%22%3A+%22en-GB%22%2C+%22comparisonItem%22%3A+%5B%7B%22geo%22%3A+%7B%22region%22%3A+%22IN-MH%22%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22cyber+security%22%7D%5D%7D%7D%5D%2C+%22requestOptions%22%3A+%7B%22property%22%3A+%22%22%2C+%22backend%22%3A+%22IZG%22%2C+%22category%22%3A+0%7D%2C+%22userConfig%22%3A+%7B%22userType%22%3A+%22USER_TYPE_SCRAPER%22%7D%7D&token=AGoL8K8AAAAAaw-vi9HJUfDT84XEU5HskyUb9UypJyzl
+2026-12-01 11:11:36,658 WARNING Google Trends fetch attempt 2 (cybersecurity, IN-MH) failed: 429 Client Error: unknown for url: https://trends.google.com/trends/api/widgetdata/multiline?hl=en-IN&tz=-330&req=%7B%22time%22%3A+%222021-12-01+2026-12-01%22%2C+%22resolution%22%3A+%22WEEK%22%2C+%22locale%22%3A+%22en-GB%22%2C+%22comparisonItem%22%3A+%5B%7B%22geo%22%3A+%7B%22region%22%3A+%22IN-MH%22%7D%2C+%22complexKeywordsRestriction%22%3A+%7B%22keyword%22%3A+%5B%7B%22type%22%3A+%22BROAD%22%2C+%22value%22%3A+%22cyber+security%22%7D%5D%7D%7D%5D%2C+%22requestOptions%22%3A+%7B%22property%22%3A+%22%22%2C+%22backend%22%3A+%22IZG%22%2C+%22category%22%3A+0%7D%2C+%22userConfig%22%3A+%7B%22userType%22%3A+%22USER_TYPE_SCRAPER%22%7D%7D&token=AGoL8K8AAAAAaw-vkP2-P5rcLFGQPRCREmOz2taVQu8t
+2026-12-01 11:12:50,760 WARNING Google Trends rate-limited (HTTP 429) on cybersecurity (IN-MH). Stopping live pulls for this run and using local data/raw/*.csv. Retry later, set SERPAPI_KEY, or pass --no-trends.
+2026-12-01 11:12:50,761 INFO Using local Google Trends CSV cybersecurity.csv for cybersecurity
+2026-12-01 11:12:53,269 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:12:53,466 INFO Chain [1] start processing
+2026-12-01 11:12:53,468 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:12:54,191 INFO Chain [1] start processing
+2026-12-01 11:12:54,193 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:12:54,202 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:12:54,202 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 19.2 RMSE 21.1 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:12:54,202 WARNING data_analytics: data_analytics.csv not found in data/raw/, skipped
+2026-12-01 11:12:54,202 WARNING digital_marketing: digital_marketing.csv not found in data/raw/, skipped
+2026-12-01 11:12:54,202 WARNING climate_tech: climate_tech.csv not found in data/raw/, skipped
+2026-12-01 11:12:54,203 WARNING quantum: quantum.csv not found in data/raw/, skipped
+2026-12-01 11:12:54,215 INFO Saved 1 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:12:54,215 INFO === Pipeline finished ===
+2026-12-01 11:13:31,592 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:13:31,594 INFO Using fresh cached CSV cybersecurity.csv (<24h old) for cybersecurity
+2026-12-01 11:13:35,556 INFO Collected 262 rows from Google Trends (IN-MH) for data_analytics
+2026-12-01 11:13:41,663 INFO Collected 262 rows from Google Trends (IN-MH) for digital_marketing
+2026-12-01 11:13:47,381 INFO Collected 262 rows from Google Trends (IN-MH) for climate_tech
+2026-12-01 11:13:53,148 INFO Collected 262 rows from Google Trends (IN-MH) for quantum
+2026-12-01 11:13:53,148 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-01 11:13:53,305 INFO Chain [1] start processing
+2026-12-01 11:13:53,469 INFO Chain [1] done processing
+2026-12-01 11:13:54,006 INFO Chain [1] start processing
+2026-12-01 11:13:54,179 INFO Chain [1] done processing
+2026-12-01 11:13:54,210 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:13:54,211 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 13.9 RMSE 17.5 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:13:54,335 INFO Chain [1] start processing
+2026-12-01 11:13:54,506 INFO Chain [1] done processing
+2026-12-01 11:13:54,840 INFO Chain [1] start processing
+2026-12-01 11:13:55,093 INFO Chain [1] done processing
+2026-12-01 11:13:55,126 WARNING data_analytics: missing {'job'}, weights re-balanced
+2026-12-01 11:13:55,127 INFO data_analytics: Quality 97.0 | Best=Prophet | MAE 6.4 RMSE 7.6 | Priority 79.6 (Emerging: watch)
+2026-12-01 11:13:55,253 INFO Chain [1] start processing
+2026-12-01 11:13:55,431 INFO Chain [1] done processing
+2026-12-01 11:13:55,779 INFO Chain [1] start processing
+2026-12-01 11:13:56,057 INFO Chain [1] done processing
+2026-12-01 11:13:56,090 WARNING digital_marketing: missing {'job'}, weights re-balanced
+2026-12-01 11:13:56,090 INFO digital_marketing: Quality 99.0 | Best=Prophet | MAE 3.6 RMSE 4.3 | Priority 55.0 (Emerging: watch)
+2026-12-01 11:13:56,212 INFO Chain [1] start processing
+2026-12-01 11:13:56,390 INFO Chain [1] done processing
+2026-12-01 11:13:56,697 INFO Chain [1] start processing
+2026-12-01 11:13:56,895 INFO Chain [1] done processing
+2026-12-01 11:13:56,926 WARNING climate_tech: missing {'job'}, weights re-balanced
+2026-12-01 11:13:56,927 INFO climate_tech: Quality 98.0 | Best=ARIMA | MAE 24.3 RMSE 26.5 | Priority 72.5 (Emerging: watch)
+2026-12-01 11:13:57,053 INFO Chain [1] start processing
+2026-12-01 11:13:57,258 INFO Chain [1] done processing
+2026-12-01 11:13:57,560 INFO Chain [1] start processing
+2026-12-01 11:13:57,764 INFO Chain [1] done processing
+2026-12-01 11:13:57,800 WARNING quantum: missing {'job'}, weights re-balanced
+2026-12-01 11:13:57,800 INFO quantum: Quality 99.0 | Best=ARIMA | MAE 7.1 RMSE 8.3 | Priority 51.7 (Emerging: watch)
+2026-12-01 11:13:57,809 INFO Saved 5 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:13:57,809 INFO === Pipeline finished ===
+2026-12-01 11:15:40,857 INFO === CourseSense ML pipeline started ===
+2026-12-01 11:15:40,858 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-01 11:15:40,861 INFO Added 2 missing course(s) to colleges.csv
+2026-12-01 11:15:41,029 INFO Chain [1] start processing
+2026-12-01 11:15:41,188 INFO Chain [1] done processing
+2026-12-01 11:15:41,698 INFO Chain [1] start processing
+2026-12-01 11:15:41,873 INFO Chain [1] done processing
+2026-12-01 11:15:41,905 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-01 11:15:41,905 INFO cybersecurity: Quality 97.0 | Best=ARIMA | MAE 13.9 RMSE 17.5 | Priority 71.7 (Crowded: specialise)
+2026-12-01 11:15:42,027 INFO Chain [1] start processing
+2026-12-01 11:15:42,200 INFO Chain [1] done processing
+2026-12-01 11:15:42,527 INFO Chain [1] start processing
+2026-12-01 11:15:42,781 INFO Chain [1] done processing
+2026-12-01 11:15:42,815 WARNING data_analytics: missing {'job'}, weights re-balanced
+2026-12-01 11:15:42,815 INFO data_analytics: Quality 97.0 | Best=Prophet | MAE 6.4 RMSE 7.6 | Priority 73.6 (Emerging: watch)
+2026-12-01 11:15:42,934 INFO Chain [1] start processing
+2026-12-01 11:15:43,106 INFO Chain [1] done processing
+2026-12-01 11:15:43,440 INFO Chain [1] start processing
+2026-12-01 11:15:43,727 INFO Chain [1] done processing
+2026-12-01 11:15:43,757 WARNING digital_marketing: missing {'job'}, weights re-balanced
+2026-12-01 11:15:43,757 INFO digital_marketing: Quality 99.0 | Best=Prophet | MAE 3.6 RMSE 4.3 | Priority 41.0 (Emerging: watch)
+2026-12-01 11:15:43,875 INFO Chain [1] start processing
+2026-12-01 11:15:44,048 INFO Chain [1] done processing
+2026-12-01 11:15:44,351 INFO Chain [1] start processing
+2026-12-01 11:15:44,554 INFO Chain [1] done processing
+2026-12-01 11:15:44,587 WARNING climate_tech: missing {'job'}, weights re-balanced
+2026-12-01 11:15:44,587 INFO climate_tech: Quality 98.0 | Best=ARIMA | MAE 24.3 RMSE 26.5 | Priority 72.5 (Emerging: watch)
+2026-12-01 11:15:44,705 INFO Chain [1] start processing
+2026-12-01 11:15:44,915 INFO Chain [1] done processing
+2026-12-01 11:15:45,216 INFO Chain [1] start processing
+2026-12-01 11:15:45,415 INFO Chain [1] done processing
+2026-12-01 11:15:45,446 WARNING quantum: missing {'job'}, weights re-balanced
+2026-12-01 11:15:45,447 INFO quantum: Quality 99.0 | Best=ARIMA | MAE 7.1 RMSE 8.3 | Priority 51.7 (Emerging: watch)
+2026-12-01 11:15:45,457 INFO Saved 5 course(s) to data/processed/ and coursesense.db
+2026-12-01 11:15:45,457 INFO === Pipeline finished ===
+2026-12-01 11:30:36,472 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-01 11:30:36,478 INFO Chain [1] start processing
+2026-12-01 11:30:36,480 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-01 11:30:37,311 INFO n_changepoints greater than number of observations. Using 19.
+2026-12-01 11:30:37,314 INFO Chain [1] start processing
+2026-12-01 11:30:37,317 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-02 10:00:08,502 INFO === CourseSense ML pipeline started ===
+2026-12-02 10:00:12,083 INFO Collected 184 rows from Google Trends (IN-MH) for cybersecurity
+2026-12-02 10:00:18,425 INFO Collected 184 rows from Google Trends (IN-MH) for data_analytics
+2026-12-02 10:00:24,470 INFO Collected 184 rows from Google Trends (IN-MH) for digital_marketing
+2026-12-02 10:00:30,196 INFO Collected 184 rows from Google Trends (IN-MH) for climate_tech
+2026-12-02 10:00:35,546 INFO Collected 184 rows from Google Trends (IN-MH) for quantum
+2026-12-02 10:00:35,546 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-02 10:00:35,815 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:00:35,818 INFO Chain [1] start processing
+2026-12-02 10:00:36,065 INFO Chain [1] done processing
+2026-12-02 10:00:37,326 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:00:37,329 INFO Chain [1] start processing
+2026-12-02 10:00:37,408 INFO Chain [1] done processing
+2026-12-02 10:00:37,445 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-02 10:00:37,446 INFO cybersecurity: Quality 99.0 | Best=ARIMA | MAE 5.1 RMSE 6.1 | Priority 5.0 (Crowded: specialise)
+2026-12-02 10:00:37,565 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:00:37,568 INFO Chain [1] start processing
+2026-12-02 10:00:37,616 INFO Chain [1] done processing
+2026-12-02 10:00:37,908 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:00:37,911 INFO Chain [1] start processing
+2026-12-02 10:00:37,996 INFO Chain [1] done processing
+2026-12-02 10:00:38,025 WARNING data_analytics: missing {'job'}, weights re-balanced
+2026-12-02 10:00:38,025 INFO data_analytics: Quality 99.0 | Best=ARIMA | MAE 1.7 RMSE 2.0 | Priority 27.3 (Emerging: watch)
+2026-12-02 10:00:38,136 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:00:38,139 INFO Chain [1] start processing
+2026-12-02 10:00:38,182 INFO Chain [1] done processing
+2026-12-02 10:00:38,439 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:00:38,441 INFO Chain [1] start processing
+2026-12-02 10:00:38,500 INFO Chain [1] done processing
+2026-12-02 10:00:38,530 WARNING digital_marketing: missing {'job'}, weights re-balanced
+2026-12-02 10:00:38,530 INFO digital_marketing: Quality 100.0 | Best=Prophet | MAE 4.3 RMSE 4.7 | Priority 21.2 (Emerging: watch)
+2026-12-02 10:00:38,646 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:00:38,649 INFO Chain [1] start processing
+2026-12-02 10:00:38,691 INFO Chain [1] done processing
+2026-12-02 10:00:38,953 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:00:38,956 INFO Chain [1] start processing
+2026-12-02 10:00:39,012 INFO Chain [1] done processing
+2026-12-02 10:00:39,043 WARNING climate_tech: missing {'job'}, weights re-balanced
+2026-12-02 10:00:39,043 INFO climate_tech: Quality 100.0 | Best=ARIMA | MAE 8.8 RMSE 10.9 | Priority 32.3 (Emerging: watch)
+2026-12-02 10:00:39,168 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:00:39,171 INFO Chain [1] start processing
+2026-12-02 10:00:39,211 INFO Chain [1] done processing
+2026-12-02 10:00:39,461 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:00:39,463 INFO Chain [1] start processing
+2026-12-02 10:00:39,512 INFO Chain [1] done processing
+2026-12-02 10:00:39,541 WARNING quantum: missing {'job'}, weights re-balanced
+2026-12-02 10:00:39,541 INFO quantum: Quality 99.0 | Best=XGBoost / GBRT | MAE 14.6 RMSE 19.4 | Priority 31.3 (Emerging: watch)
+2026-12-02 10:00:39,558 INFO Saved 5 course(s) to data/processed/ and coursesense.db
+2026-12-02 10:00:39,558 INFO === Pipeline finished ===
+2026-12-02 10:15:54,126 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:15:54,132 INFO Chain [1] start processing
+2026-12-02 10:15:54,313 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-02 10:15:56,010 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:15:56,015 INFO Chain [1] start processing
+2026-12-02 10:15:56,018 WARNING Prophet runtime unavailable (Failed with error [WinError 623] {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL
+); using seasonal-trend fallback
+2026-12-02 10:19:18,503 INFO === CourseSense ML pipeline started (horizon=10y) ===
+2026-12-02 10:19:21,893 INFO Collected 262 rows from Google Trends (IN-MH) for cybersecurity
+2026-12-02 10:19:27,847 INFO Collected 262 rows from Google Trends (IN-MH) for data_analytics
+2026-12-02 10:19:32,329 WARNING Google Trends rate-limited (HTTP 429) on digital_marketing (IN-MH). Stopping live pulls for this run and using local data/raw/*.csv.
+2026-12-02 10:19:32,332 INFO Using local Google Trends CSV digital_marketing.csv for digital_marketing
+2026-12-02 10:19:32,332 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-02 10:19:32,506 INFO Chain [1] start processing
+2026-12-02 10:19:32,779 INFO Chain [1] done processing
+2026-12-02 10:19:33,327 INFO Chain [1] start processing
+2026-12-02 10:19:33,531 INFO Chain [1] done processing
+2026-12-02 10:19:33,580 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-02 10:19:33,581 INFO cybersecurity: Quality 100.0 | Best=Random Forest | MAE 7.7 RMSE 9.8 | Priority 24.7 (Crowded: specialise)
+2026-12-02 10:19:33,708 INFO Chain [1] start processing
+2026-12-02 10:19:33,846 INFO Chain [1] done processing
+2026-12-02 10:19:34,176 INFO Chain [1] start processing
+2026-12-02 10:19:34,349 INFO Chain [1] done processing
+2026-12-02 10:19:34,396 WARNING data_analytics: missing {'job'}, weights re-balanced
+2026-12-02 10:19:34,396 INFO data_analytics: Quality 98.0 | Best=Prophet | MAE 7.1 RMSE 8.6 | Priority 75.6 (Emerging: watch)
+2026-12-02 10:19:34,530 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:19:34,533 INFO Chain [1] start processing
+2026-12-02 10:19:34,579 INFO Chain [1] done processing
+2026-12-02 10:19:34,844 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:19:34,847 INFO Chain [1] start processing
+2026-12-02 10:19:34,906 INFO Chain [1] done processing
+2026-12-02 10:19:34,946 WARNING digital_marketing: missing {'job'}, weights re-balanced
+2026-12-02 10:19:34,946 INFO digital_marketing: Quality 100.0 | Best=Prophet | MAE 4.3 RMSE 4.7 | Priority 22.9 (Emerging: watch)
+2026-12-02 10:19:35,063 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:19:35,066 INFO Chain [1] start processing
+2026-12-02 10:19:35,108 INFO Chain [1] done processing
+2026-12-02 10:19:35,372 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:19:35,375 INFO Chain [1] start processing
+2026-12-02 10:19:35,432 INFO Chain [1] done processing
+2026-12-02 10:19:35,474 WARNING climate_tech: missing {'job'}, weights re-balanced
+2026-12-02 10:19:35,474 INFO climate_tech: Quality 100.0 | Best=ARIMA | MAE 8.8 RMSE 10.9 | Priority 35.9 (Emerging: watch)
+2026-12-02 10:19:35,598 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 10:19:35,600 INFO Chain [1] start processing
+2026-12-02 10:19:35,638 INFO Chain [1] done processing
+2026-12-02 10:19:35,889 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 10:19:35,892 INFO Chain [1] start processing
+2026-12-02 10:19:35,939 INFO Chain [1] done processing
+2026-12-02 10:19:35,980 WARNING quantum: missing {'job'}, weights re-balanced
+2026-12-02 10:19:35,981 INFO quantum: Quality 99.0 | Best=XGBoost / GBRT | MAE 14.6 RMSE 19.4 | Priority 34.9 (Emerging: watch)
+2026-12-02 10:19:35,995 INFO Saved 5 course(s) to data/processed/ and coursesense.db
+2026-12-02 10:19:35,995 INFO === Pipeline finished ===
+2026-12-02 12:46:29,572 INFO === CourseSense ML pipeline started (horizon=10y) ===
+2026-12-02 12:46:30,676 WARNING Google Trends rate-limited (HTTP 429) on cybersecurity (IN-MH). Stopping live pulls for this run and using local data/raw/*.csv.
+2026-12-02 12:46:30,677 INFO Using local Google Trends CSV cybersecurity.csv for cybersecurity
+2026-12-02 12:46:30,678 INFO Adzuna keys not set (ADZUNA_APP_ID, ADZUNA_APP_KEY): using saved job_counts.csv
+2026-12-02 12:46:30,918 INFO Chain [1] start processing
+2026-12-02 12:46:31,367 INFO Chain [1] done processing
+2026-12-02 12:46:32,356 INFO Chain [1] start processing
+2026-12-02 12:46:32,561 INFO Chain [1] done processing
+2026-12-02 12:46:32,609 WARNING cybersecurity: missing {'job'}, weights re-balanced
+2026-12-02 12:46:32,609 INFO cybersecurity: Quality 100.0 | Best=Random Forest | MAE 7.7 RMSE 9.8 | Priority 24.7 (Crowded: specialise)
+2026-12-02 12:46:32,729 INFO Chain [1] start processing
+2026-12-02 12:46:32,857 INFO Chain [1] done processing
+2026-12-02 12:46:33,192 INFO Chain [1] start processing
+2026-12-02 12:46:33,371 INFO Chain [1] done processing
+2026-12-02 12:46:33,418 WARNING data_analytics: missing {'job'}, weights re-balanced
+2026-12-02 12:46:33,419 INFO data_analytics: Quality 98.0 | Best=Prophet | MAE 7.1 RMSE 8.6 | Priority 75.6 (Emerging: watch)
+2026-12-02 12:46:33,534 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 12:46:33,536 INFO Chain [1] start processing
+2026-12-02 12:46:33,575 INFO Chain [1] done processing
+2026-12-02 12:46:33,829 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 12:46:33,832 INFO Chain [1] start processing
+2026-12-02 12:46:33,887 INFO Chain [1] done processing
+2026-12-02 12:46:33,929 WARNING digital_marketing: missing {'job'}, weights re-balanced
+2026-12-02 12:46:33,930 INFO digital_marketing: Quality 100.0 | Best=Prophet | MAE 4.3 RMSE 4.7 | Priority 22.9 (Emerging: watch)
+2026-12-02 12:46:34,049 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 12:46:34,052 INFO Chain [1] start processing
+2026-12-02 12:46:34,091 INFO Chain [1] done processing
+2026-12-02 12:46:34,352 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 12:46:34,355 INFO Chain [1] start processing
+2026-12-02 12:46:34,405 INFO Chain [1] done processing
+2026-12-02 12:46:34,445 WARNING climate_tech: missing {'job'}, weights re-balanced
+2026-12-02 12:46:34,445 INFO climate_tech: Quality 100.0 | Best=ARIMA | MAE 8.8 RMSE 10.9 | Priority 35.9 (Emerging: watch)
+2026-12-02 12:46:34,559 INFO n_changepoints greater than number of observations. Using 15.
+2026-12-02 12:46:34,561 INFO Chain [1] start processing
+2026-12-02 12:46:34,596 INFO Chain [1] done processing
+2026-12-02 12:46:34,855 INFO n_changepoints greater than number of observations. Using 20.
+2026-12-02 12:46:34,858 INFO Chain [1] start processing
+2026-12-02 12:46:34,898 INFO Chain [1] done processing
+2026-12-02 12:46:34,940 WARNING quantum: missing {'job'}, weights re-balanced
+2026-12-02 12:46:34,941 INFO quantum: Quality 99.0 | Best=XGBoost / GBRT | MAE 14.6 RMSE 19.4 | Priority 34.9 (Emerging: watch)
+2026-12-02 12:46:34,956 INFO Saved 5 course(s) to data/processed/ and coursesense.db
+2026-12-02 12:46:34,956 INFO === Pipeline finished ===
