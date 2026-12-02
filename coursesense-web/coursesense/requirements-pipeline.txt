@@ -1,0 +1,12 @@
+pandas
+numpy
+prophet
+plotly
+requests
+pytrends
+scikit-learn
+rapidfuzz
+statsmodels
+xgboost
+fastapi
+uvicorn
