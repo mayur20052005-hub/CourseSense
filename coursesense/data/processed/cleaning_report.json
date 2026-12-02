@@ -1,0 +1,159 @@
+{
+  "cybersecurity": {
+    "slug": "cybersecurity",
+    "file": "cybersecurity.csv",
+    "granularity": "monthly",
+    "name_normalization": {
+      "raw": "CYBER SECURITY",
+      "normalized_slug": "cybersecurity",
+      "normalized_name": "Cybersecurity, digital forensics and AI Security",
+      "confidence": 100.0,
+      "engine": "rapidfuzz"
+    },
+    "raw_column": "CYBER SECURITY",
+    "raw_rows": 262,
+    "low_volume_parsed": 0,
+    "invalid_rows_dropped": 0,
+    "duplicate_dates_merged": 0,
+    "monthly_observations": 61,
+    "missing_months_imputed": 0,
+    "imputation_engine": "none_needed",
+    "anomalies_smoothed": 0,
+    "anomaly_details": [],
+    "anomaly_engine": "sklearn_isolation_forest",
+    "quality_score": 100.0,
+    "date_range": [
+      "2021-11-01",
+      "2026-11-01"
+    ]
+  },
+  "data_analytics": {
+    "slug": "data_analytics",
+    "file": "data_analytics.csv",
+    "granularity": "monthly",
+    "name_normalization": {
+      "raw": "DATA ANALYTICS",
+      "normalized_slug": "data_analytics",
+      "normalized_name": "Data Analytics, Applied AI and Business Intelligence",
+      "confidence": 100.0,
+      "engine": "rapidfuzz"
+    },
+    "raw_column": "DATA ANALYTICS",
+    "raw_rows": 262,
+    "low_volume_parsed": 0,
+    "invalid_rows_dropped": 0,
+    "duplicate_dates_merged": 0,
+    "monthly_observations": 61,
+    "missing_months_imputed": 0,
+    "imputation_engine": "none_needed",
+    "anomalies_smoothed": 2,
+    "anomaly_details": [
+      {
+        "date": "2023-06-01",
+        "original": 88.0,
+        "cleaned": 74.76
+      },
+      {
+        "date": "2025-10-01",
+        "original": 53.25,
+        "cleaned": 68.11
+      }
+    ],
+    "anomaly_engine": "sklearn_isolation_forest",
+    "quality_score": 98.0,
+    "date_range": [
+      "2021-11-01",
+      "2026-11-01"
+    ]
+  },
+  "digital_marketing": {
+    "slug": "digital_marketing",
+    "file": "digital_marketing.csv",
+    "granularity": "weekly",
+    "name_normalization": {
+      "raw": "DIGITAL MARKETING",
+      "normalized_slug": "digital_marketing",
+      "normalized_name": "Digital Marketing, Growth Analytics and E-Commerce",
+      "confidence": 100.0,
+      "engine": "rapidfuzz"
+    },
+    "raw_column": "DIGITAL MARKETING",
+    "raw_rows": 184,
+    "low_volume_parsed": 0,
+    "invalid_rows_dropped": 0,
+    "duplicate_dates_merged": 0,
+    "monthly_observations": 27,
+    "missing_months_imputed": 0,
+    "imputation_engine": "none_needed",
+    "anomalies_smoothed": 0,
+    "anomaly_details": [],
+    "anomaly_engine": "sklearn_isolation_forest",
+    "quality_score": 100.0,
+    "date_range": [
+      "2026-06-08",
+      "2026-12-07"
+    ]
+  },
+  "climate_tech": {
+    "slug": "climate_tech",
+    "file": "climate_tech.csv",
+    "granularity": "weekly",
+    "name_normalization": {
+      "raw": "ENERGY STORAGE",
+      "normalized_slug": "climate_tech",
+      "normalized_name": "Climate Technology, Energy Storage and Carbon Managements",
+      "confidence": 100.0,
+      "engine": "rapidfuzz"
+    },
+    "raw_column": "ENERGY STORAGE",
+    "raw_rows": 184,
+    "low_volume_parsed": 0,
+    "invalid_rows_dropped": 0,
+    "duplicate_dates_merged": 0,
+    "monthly_observations": 27,
+    "missing_months_imputed": 0,
+    "imputation_engine": "none_needed",
+    "anomalies_smoothed": 0,
+    "anomaly_details": [],
+    "anomaly_engine": "sklearn_isolation_forest",
+    "quality_score": 100.0,
+    "date_range": [
+      "2026-06-08",
+      "2026-12-07"
+    ]
+  },
+  "quantum": {
+    "slug": "quantum",
+    "file": "quantum.csv",
+    "granularity": "weekly",
+    "name_normalization": {
+      "raw": "QUANTUM COMPUTING",
+      "normalized_slug": "quantum",
+      "normalized_name": "Quantum Computing, Quantum information and Cryptography",
+      "confidence": 100.0,
+      "engine": "rapidfuzz"
+    },
+    "raw_column": "QUANTUM COMPUTING",
+    "raw_rows": 184,
+    "low_volume_parsed": 0,
+    "invalid_rows_dropped": 0,
+    "duplicate_dates_merged": 0,
+    "monthly_observations": 27,
+    "missing_months_imputed": 0,
+    "imputation_engine": "none_needed",
+    "anomalies_smoothed": 1,
+    "anomaly_details": [
+      {
+        "date": "2026-08-24",
+        "original": 0.0,
+        "cleaned": 18.14
+      }
+    ],
+    "anomaly_engine": "sklearn_isolation_forest",
+    "quality_score": 99.0,
+    "date_range": [
+      "2026-06-08",
+      "2026-12-07"
+    ]
+  }
+}
