@@ -1,0 +1,3714 @@
+{
+  "generated_from": "degree_catalog.py",
+  "reference_sources": [
+    {
+      "name": "Collegedunia",
+      "url": "https://collegedunia.com/",
+      "scope": "Indian college and course listings"
+    },
+    {
+      "name": "Shiksha",
+      "url": "https://www.shiksha.com/",
+      "scope": "Indian course, fee and admission data"
+    },
+    {
+      "name": "NIRF India Rankings",
+      "url": "https://www.nirfindia.org/",
+      "scope": "Official Indian university rankings"
+    },
+    {
+      "name": "AICTE",
+      "url": "https://www.aicte-india.org/",
+      "scope": "Technical and management program approvals"
+    },
+    {
+      "name": "UGC",
+      "url": "https://www.ugc.gov.in/",
+      "scope": "University and degree recognition"
+    },
+    {
+      "name": "QS World University Rankings",
+      "url": "https://www.topuniversities.com/",
+      "scope": "Foreign university benchmarking"
+    },
+    {
+      "name": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/",
+      "scope": "Foreign university benchmarking"
+    }
+  ],
+  "field_labels": {
+    "Tech": "Tech & Computing",
+    "Engineering": "Engineering & Core Tech",
+    "Business": "Business & Management",
+    "Interdisciplinary": "Interdisciplinary & Bio-AI",
+    "Medical": "Medical & Health Sciences",
+    "Law": "Law & Public Policy",
+    "Design": "Design, Media & Architecture",
+    "Commerce": "Commerce, Economics & Finance",
+    "Science": "Science & Environment",
+    "Agriculture": "Agriculture & Food Tech",
+    "Hospitality": "Hospitality, Travel & Culinary",
+    "Education": "Education & Social Sciences",
+    "Humanities": "Humanities, Arts & Media"
+  },
+  "courses": [
+    {
+      "slug": "btech_cse_ai_ml",
+      "field": "Tech",
+      "short": "B.Tech CSE (AI & ML)",
+      "name": "B.Tech in Computer Science & Engineering (Artificial Intelligence and Machine Learning)",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE/UGC degree (about 160 credits)",
+      "intlRef": "National: IIT Bombay, IIT Delhi, IIT Madras, IIIT Hyderabad (Collegedunia / NIRF) | Foreign: MIT EECS, Stanford Computer Science, Carnegie Mellon SCS",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        54.5,
+        70.2,
+        75.8,
+        77.6,
+        83.3,
+        88.0
+      ],
+      "jobHistory": [
+        60.2,
+        74.2,
+        76.6,
+        86.8,
+        89.1,
+        90.0
+      ],
+      "growthRate": 0.33,
+      "cap": 99.0,
+      "colleges": 24,
+      "label": "About 24",
+      "specs": [
+        "Generative AI & LLM Systems",
+        "MLOps & Data Engineering",
+        "Applied Computer Vision"
+      ],
+      "cities": {
+        "Pune": 93,
+        "Mumbai": 90,
+        "Nagpur": 62,
+        "Nashik": 53,
+        "Chhatrapati Sambhajinagar": 44,
+        "Kolhapur": 39
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "data_analytics",
+      "field": "Tech",
+      "short": "B.Sc. Data Science",
+      "name": "B.Sc. in Data Science, Statistics and Business Analytics",
+      "courseType": "Bachelor's Degree (B.Sc.)",
+      "creditModel": "3-4 year UGC degree (about 120-160 credits)",
+      "intlRef": "National: IIT Madras BS Data Science, Christ University, NMIMS (Collegedunia / Shiksha) | Foreign: UC Berkeley Data Science, NYU Center for Data Science, UCL Statistical Science",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        72.2,
+        76.0,
+        79.1,
+        84.4,
+        84.2,
+        84.0
+      ],
+      "jobHistory": [
+        80.1,
+        82.1,
+        79.4,
+        79.8,
+        84.3,
+        86.0
+      ],
+      "growthRate": 0.32,
+      "cap": 99.0,
+      "colleges": 18,
+      "label": "About 18",
+      "specs": [
+        "Business Intelligence",
+        "Statistical Modelling",
+        "Data Storytelling"
+      ],
+      "cities": {
+        "Pune": 93,
+        "Mumbai": 90,
+        "Nagpur": 62,
+        "Nashik": 53,
+        "Chhatrapati Sambhajinagar": 44,
+        "Kolhapur": 39
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "field": "Tech",
+      "short": "B.Tech Cybersecurity",
+      "name": "B.Tech in Cybersecurity, Digital Forensics and AI Security",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE degree + ISC2/CompTIA mapping",
+      "intlRef": "National: NFSU Gandhinagar, IIT Kanpur, VJTI Mumbai (Collegedunia / NIRF) | Foreign: Carnegie Mellon MSIS, ETH Zurich Cyber Security, Royal Holloway Information Security",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        59.0,
+        69.5,
+        71.2,
+        72.0,
+        75.8,
+        78.0
+      ],
+      "jobHistory": [
+        65.9,
+        68.0,
+        73.7,
+        80.6,
+        81.0,
+        83.0
+      ],
+      "growthRate": 0.31,
+      "cap": 99.0,
+      "colleges": 85,
+      "label": "About 85",
+      "specs": [
+        "AI Threat Intelligence",
+        "Cloud Zero-Trust Architecture",
+        "Digital Forensics & Incident Response"
+      ],
+      "cities": {
+        "Pune": 93,
+        "Mumbai": 90,
+        "Nagpur": 62,
+        "Nashik": 53,
+        "Chhatrapati Sambhajinagar": 44,
+        "Kolhapur": 39
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "quantum",
+      "field": "Tech",
+      "short": "M.Tech Quantum Computing",
+      "name": "M.Tech / M.S. in Quantum Computing, Quantum Information and Cryptography",
+      "courseType": "Master's Degree (M.Tech / M.S.)",
+      "creditModel": "2-year M.Tech / 80 credits + National Quantum Mission lab work",
+      "intlRef": "National: IIT Madras, IISc Bengaluru, IIIT Pune (National Quantum Mission / Collegedunia) | Foreign: MIT Quantum Information, ETH Zurich Quantum Engineering, Waterloo Institute for Quantum Computing",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        23.3,
+        29.6,
+        31.5,
+        33.5,
+        35.5,
+        38.0
+      ],
+      "jobHistory": [
+        33.9,
+        34.3,
+        33.7,
+        36.0,
+        36.9,
+        36.0
+      ],
+      "growthRate": 0.32,
+      "cap": 78.0,
+      "colleges": 6,
+      "label": "About 6",
+      "specs": [
+        "Quantum Algorithms",
+        "Post-Quantum Cryptography",
+        "Quantum Hardware & Error Correction"
+      ],
+      "cities": {
+        "Pune": 93,
+        "Mumbai": 90,
+        "Nagpur": 62,
+        "Nashik": 53,
+        "Chhatrapati Sambhajinagar": 44,
+        "Kolhapur": 39
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "btech_vlsi",
+      "field": "Engineering",
+      "short": "B.Tech ECE (VLSI)",
+      "name": "B.Tech in Electronics & Communication Engineering (VLSI and Semiconductor Design)",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE degree + India Semiconductor Mission credits",
+      "intlRef": "National: IIT Bombay, IIT Madras, NIT Surathkal, COEP Pune (Collegedunia / NIRF) | Foreign: Purdue ECE, Arizona State Microelectronics, KU Leuven / IMEC",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        47.0,
+        51.1,
+        59.8,
+        66.1,
+        67.4,
+        72.0
+      ],
+      "jobHistory": [
+        51.3,
+        59.6,
+        65.1,
+        65.7,
+        72.9,
+        82.0
+      ],
+      "growthRate": 0.32,
+      "cap": 99.0,
+      "colleges": 9,
+      "label": "About 9",
+      "specs": [
+        "RTL & UVM Verification",
+        "Chiplet Packaging",
+        "AI Accelerator Silicon"
+      ],
+      "cities": {
+        "Pune": 94,
+        "Mumbai": 80,
+        "Chhatrapati Sambhajinagar": 66,
+        "Nashik": 61,
+        "Nagpur": 57,
+        "Kolhapur": 48
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "btech_ev",
+      "field": "Engineering",
+      "short": "B.Tech EV & Power",
+      "name": "B.Tech in Electrical & Electronics Engineering (Electric Vehicles and Power Systems)",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE degree + SAE EV certification track",
+      "intlRef": "National: IIT Madras, BITS Pilani, VIT Vellore, ARAI Academy (Collegedunia) | Foreign: TU Munich Automotive Engineering, RWTH Aachen, University of Michigan Mobility",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        49.4,
+        58.6,
+        61.4,
+        63.4,
+        66.7,
+        70.0
+      ],
+      "jobHistory": [
+        58.6,
+        68.9,
+        66.4,
+        78.1,
+        74.7,
+        78.0
+      ],
+      "growthRate": 0.32,
+      "cap": 98.0,
+      "colleges": 14,
+      "label": "About 14",
+      "specs": [
+        "Battery Management Systems",
+        "Power Electronics",
+        "ADAS Sensor Fusion"
+      ],
+      "cities": {
+        "Pune": 94,
+        "Mumbai": 80,
+        "Chhatrapati Sambhajinagar": 66,
+        "Nashik": 61,
+        "Nagpur": 57,
+        "Kolhapur": 48
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "btech_robotics",
+      "field": "Engineering",
+      "short": "B.Tech Robotics",
+      "name": "B.Tech in Mechanical Engineering (Robotics, Mechatronics and Smart Manufacturing)",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE degree + ROS2/Siemens lab credits",
+      "intlRef": "National: IIT Kanpur, IIITDM Jabalpur, COEP Pune, MIT-WPU (Collegedunia / Shiksha) | Foreign: ETH Zurich Robotics, Carnegie Mellon MRSD, UPenn GRASP Lab",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        47.7,
+        55.4,
+        61.7,
+        61.2,
+        60.9,
+        64.0
+      ],
+      "jobHistory": [
+        48.7,
+        52.8,
+        58.6,
+        60.4,
+        64.4,
+        69.0
+      ],
+      "growthRate": 0.31,
+      "cap": 89.0,
+      "colleges": 16,
+      "label": "About 16",
+      "specs": [
+        "Industrial Robotics",
+        "Digital Twin Manufacturing",
+        "Precision Control & Actuation"
+      ],
+      "cities": {
+        "Pune": 94,
+        "Mumbai": 80,
+        "Chhatrapati Sambhajinagar": 66,
+        "Nashik": 61,
+        "Nagpur": 57,
+        "Kolhapur": 48
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "climate_tech",
+      "field": "Engineering",
+      "short": "M.Tech Climate Tech",
+      "name": "B.Tech / M.Tech in Climate Technology, Energy Storage and Carbon Management",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "4-year B.Tech or 2-year M.Tech + NEP green credits",
+      "intlRef": "National: IIT Bombay CTARA, IIT Delhi, ICT Mumbai (NIRF / Collegedunia) | Foreign: Imperial College London, TU Delft Sustainable Energy, ETH Zurich",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        44.4,
+        49.2,
+        55.6,
+        60.5,
+        65.0,
+        71.0
+      ],
+      "jobHistory": [
+        51.4,
+        61.3,
+        62.9,
+        62.0,
+        66.8,
+        70.0
+      ],
+      "growthRate": 0.33,
+      "cap": 91.0,
+      "colleges": 3,
+      "label": "About 3",
+      "specs": [
+        "Grid-Scale Storage",
+        "Green Hydrogen Systems",
+        "Carbon Accounting & ESG"
+      ],
+      "cities": {
+        "Pune": 94,
+        "Mumbai": 80,
+        "Chhatrapati Sambhajinagar": 66,
+        "Nashik": 61,
+        "Nagpur": 57,
+        "Kolhapur": 48
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "mba_business_analytics",
+      "field": "Business",
+      "short": "MBA Business Analytics",
+      "name": "MBA / PGDM in Business Analytics, Supply Chain AI and Decision Science",
+      "courseType": "Master's Degree (MBA / PGDM)",
+      "creditModel": "2-year MBA / 100 credits + analytics capstone",
+      "intlRef": "National: IIM Bangalore, IIM Mumbai, SIBM Pune (Collegedunia / NIRF) | Foreign: MIT Sloan MBAn, UT Austin MSBA, Rotterdam School of Management",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        57.2,
+        59.6,
+        61.5,
+        70.4,
+        74.6,
+        75.0
+      ],
+      "jobHistory": [
+        61.9,
+        70.0,
+        72.9,
+        73.3,
+        76.4,
+        79.0
+      ],
+      "growthRate": 0.31,
+      "cap": 99.0,
+      "colleges": 26,
+      "label": "About 26",
+      "specs": [
+        "AI Supply Chain Optimization",
+        "Product & Growth Analytics",
+        "Enterprise Revenue Modelling"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 84,
+        "Nagpur": 58,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 42,
+        "Kolhapur": 37
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "mba_fintech",
+      "field": "Business",
+      "short": "MBA FinTech",
+      "name": "MBA / M.Sc. in FinTech, Digital Banking and Quantitative Risk Analytics",
+      "courseType": "Master's Degree (MBA / M.Sc.)",
+      "creditModel": "2-year MBA / 100 credits + CFA/FinTech modules",
+      "intlRef": "National: IIM Calcutta, NMIMS Mumbai, JBIMS Mumbai (Collegedunia) | Foreign: NYU Stern FinTech, NUS Digital Financial Technology, Imperial College FinTech",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        48.9,
+        56.8,
+        60.3,
+        61.6,
+        66.0,
+        67.0
+      ],
+      "jobHistory": [
+        58.9,
+        67.3,
+        68.3,
+        65.2,
+        71.9,
+        76.0
+      ],
+      "growthRate": 0.31,
+      "cap": 96.0,
+      "colleges": 12,
+      "label": "About 12",
+      "specs": [
+        "Digital Payments & RegTech",
+        "ML Credit & Fraud Modelling",
+        "Quantitative Portfolio Analytics"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 84,
+        "Nagpur": 58,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 42,
+        "Kolhapur": 37
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "digital_marketing",
+      "field": "Business",
+      "short": "BBA / MBA Marketing",
+      "name": "BBA / MBA in Digital Marketing, MarTech Attribution and E-Commerce",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "3-year BBA or 2-year MBA with Google/Meta certification",
+      "intlRef": "National: MICA Ahmedabad, NMIMS Mumbai, Symbiosis Pune (Collegedunia) | Foreign: Kellogg School of Management, Columbia Business School, London Business School",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        60.0,
+        61.4,
+        60.5,
+        59.4,
+        60.8,
+        63.0
+      ],
+      "jobHistory": [
+        53.0,
+        53.3,
+        59.8,
+        54.9,
+        60.0,
+        61.0
+      ],
+      "growthRate": 0.26,
+      "cap": 83.0,
+      "colleges": 42,
+      "label": "About 42",
+      "specs": [
+        "MarTech & Attribution",
+        "E-Commerce Growth",
+        "AI Content Automation"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 84,
+        "Nagpur": 58,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 42,
+        "Kolhapur": 37
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "mba_hr",
+      "field": "Business",
+      "short": "MBA Human Resources",
+      "name": "MBA in Human Resource Management, Talent Analytics and Organisational Behaviour",
+      "courseType": "Master's Degree (MBA / PGDM)",
+      "creditModel": "2-year MBA / 100 credits + HR analytics lab",
+      "intlRef": "National: XLRI Jamshedpur, TISS Mumbai, IIM Indore (Collegedunia / NIRF) | Foreign: Cornell ILR School, London School of Economics, INSEAD",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        53.2,
+        54.7,
+        56.4,
+        57.6,
+        56.3,
+        60.0
+      ],
+      "jobHistory": [
+        55.1,
+        56.9,
+        59.1,
+        57.5,
+        61.0,
+        64.0
+      ],
+      "growthRate": 0.28,
+      "cap": 84.0,
+      "colleges": 35,
+      "label": "About 35",
+      "specs": [
+        "Talent Analytics",
+        "Organisation Design",
+        "HR Technology"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 84,
+        "Nagpur": 58,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 42,
+        "Kolhapur": 37
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "msc_bioinformatics",
+      "field": "Interdisciplinary",
+      "short": "M.Sc. Bioinformatics",
+      "name": "B.Tech / M.Sc. in Computational Biology, Bioinformatics and Health AI",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "4-year B.Tech or 2-year M.Sc. + genomics lab",
+      "intlRef": "National: IBAB Bengaluru, IIT Delhi, Savitribai Phule Pune University (Collegedunia) | Foreign: Harvard Biomedical Informatics, UC San Diego Bioinformatics, ETH Zurich Computational Biology",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        34.9,
+        45.2,
+        48.4,
+        49.3,
+        53.0,
+        56.0
+      ],
+      "jobHistory": [
+        37.5,
+        46.0,
+        54.0,
+        50.3,
+        58.9,
+        60.0
+      ],
+      "growthRate": 0.32,
+      "cap": 80.0,
+      "colleges": 5,
+      "label": "About 5",
+      "specs": [
+        "Genomics & AlphaFold",
+        "Clinical AI & EHR Informatics",
+        "Drug Discovery ML"
+      ],
+      "cities": {
+        "Pune": 87,
+        "Mumbai": 84,
+        "Nagpur": 55,
+        "Nashik": 45,
+        "Chhatrapati Sambhajinagar": 39,
+        "Kolhapur": 34
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "btech_biotech",
+      "field": "Interdisciplinary",
+      "short": "B.Tech Biotechnology",
+      "name": "B.Tech in Biotechnology, Bioprocess Engineering and Genetic Engineering",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE degree + bioprocess pilot plant",
+      "intlRef": "National: IIT Delhi, IIT Madras, VIT Vellore, Manipal (Collegedunia / NIRF) | Foreign: MIT Biotechnology, Stanford Bioengineering, University of Cambridge",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        40.2,
+        46.5,
+        52.5,
+        57.0,
+        56.3,
+        58.0
+      ],
+      "jobHistory": [
+        49.5,
+        56.9,
+        60.6,
+        60.9,
+        61.4,
+        64.0
+      ],
+      "growthRate": 0.3,
+      "cap": 84.0,
+      "colleges": 30,
+      "label": "About 30",
+      "specs": [
+        "Bioprocess Engineering",
+        "Genetic Engineering",
+        "Biomanufacturing"
+      ],
+      "cities": {
+        "Pune": 87,
+        "Mumbai": 84,
+        "Nagpur": 55,
+        "Nashik": 45,
+        "Chhatrapati Sambhajinagar": 39,
+        "Kolhapur": 34
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "msc_env_science",
+      "field": "Interdisciplinary",
+      "short": "M.Sc. Environmental Science",
+      "name": "B.Sc. / M.Sc. in Environmental Science, Climate Risk and Sustainability",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "3-year B.Sc. or 2-year M.Sc. + field practicum",
+      "intlRef": "National: Delhi University, TERI SAS, Fergusson College Pune (Collegedunia) | Foreign: Yale School of the Environment, Imperial College London, University of British Columbia",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        36.4,
+        40.1,
+        41.6,
+        49.4,
+        52.9,
+        54.0
+      ],
+      "jobHistory": [
+        55.6,
+        56.7,
+        54.4,
+        56.4,
+        59.3,
+        58.0
+      ],
+      "growthRate": 0.31,
+      "cap": 78.0,
+      "colleges": 22,
+      "label": "About 22",
+      "specs": [
+        "Climate Risk",
+        "Sustainability Policy",
+        "Environmental Data Science"
+      ],
+      "cities": {
+        "Pune": 87,
+        "Mumbai": 84,
+        "Nagpur": 55,
+        "Nashik": 45,
+        "Chhatrapati Sambhajinagar": 39,
+        "Kolhapur": 34
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "ba_psychology",
+      "field": "Interdisciplinary",
+      "short": "B.A. Psychology",
+      "name": "B.A. / M.A. in Psychology, Cognitive Science and Behavioural Science",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "3-year B.A. or 2-year M.A. + research thesis",
+      "intlRef": "National: Delhi University, Christ University, Ashoka University (Collegedunia) | Foreign: Harvard Psychology, Stanford Psychology, UCL Psychology",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        43.6,
+        46.8,
+        54.1,
+        60.2,
+        60.8,
+        62.0
+      ],
+      "jobHistory": [
+        46.5,
+        51.3,
+        49.8,
+        59.9,
+        56.6,
+        60.0
+      ],
+      "growthRate": 0.3,
+      "cap": 82.0,
+      "colleges": 18,
+      "label": "About 18",
+      "specs": [
+        "Cognitive Neuroscience",
+        "Behavioural Science",
+        "Mental Health Technology"
+      ],
+      "cities": {
+        "Pune": 87,
+        "Mumbai": 84,
+        "Nagpur": 55,
+        "Nashik": 45,
+        "Chhatrapati Sambhajinagar": 39,
+        "Kolhapur": 34
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "mbbs",
+      "field": "Medical",
+      "short": "MBBS",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBBS)",
+      "courseType": "Professional Degree (MBBS)",
+      "creditModel": "5.5-year NMC programme including internship",
+      "intlRef": "National: AIIMS New Delhi, CMC Vellore, AFMC Pune (NIRF / Collegedunia) | Foreign: Harvard Medical School, Johns Hopkins Medicine, University of Oxford",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        94.7,
+        95.1,
+        96.0,
+        93.8,
+        95.3,
+        96.0
+      ],
+      "jobHistory": [
+        75.2,
+        85.7,
+        90.4,
+        89.5,
+        93.1,
+        96.0
+      ],
+      "growthRate": 0.29,
+      "cap": 99.0,
+      "colleges": 60,
+      "label": "About 60",
+      "specs": [
+        "Clinical Practice",
+        "Community Medicine",
+        "Medical Research"
+      ],
+      "cities": {
+        "Mumbai": 96,
+        "Pune": 92,
+        "Nagpur": 74,
+        "Nashik": 62,
+        "Chhatrapati Sambhajinagar": 58,
+        "Kolhapur": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "bds",
+      "field": "Medical",
+      "short": "BDS",
+      "name": "Bachelor of Dental Surgery (BDS)",
+      "courseType": "Professional Degree (BDS)",
+      "creditModel": "5-year DCI programme including internship",
+      "intlRef": "National: Maulana Azad Institute, Manipal, KLE Belagavi (Collegedunia) | Foreign: University of Michigan Dentistry, King's College London, University of Melbourne",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        62.1,
+        64.1,
+        63.0,
+        67.8,
+        67.9,
+        70.0
+      ],
+      "jobHistory": [
+        63.9,
+        63.6,
+        66.7,
+        69.7,
+        66.3,
+        68.0
+      ],
+      "growthRate": 0.26,
+      "cap": 90.0,
+      "colleges": 40,
+      "label": "About 40",
+      "specs": [
+        "Oral Implantology",
+        "Cosmetic Dentistry",
+        "Digital Dentistry"
+      ],
+      "cities": {
+        "Mumbai": 96,
+        "Pune": 92,
+        "Nagpur": 74,
+        "Nashik": 62,
+        "Chhatrapati Sambhajinagar": 58,
+        "Kolhapur": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "bpharm",
+      "field": "Medical",
+      "short": "B.Pharm",
+      "name": "Bachelor of Pharmacy (B.Pharm) / Doctor of Pharmacy (Pharm.D.)",
+      "courseType": "Professional Degree (B.Pharm / Pharm.D.)",
+      "creditModel": "4-year B.Pharm or 6-year Pharm.D. (PCI)",
+      "intlRef": "National: NIPER Mohali, ICT Mumbai, Jamia Hamdard (NIRF / Collegedunia) | Foreign: UCSF Pharmacy, UNC Chapel Hill Pharmacy, UCL School of Pharmacy",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        74.9,
+        75.9,
+        79.3,
+        76.6,
+        75.7,
+        78.0
+      ],
+      "jobHistory": [
+        64.2,
+        72.5,
+        72.7,
+        74.6,
+        76.5,
+        82.0
+      ],
+      "growthRate": 0.29,
+      "cap": 99.0,
+      "colleges": 120,
+      "label": "About 120",
+      "specs": [
+        "Clinical Pharmacy",
+        "Pharmaceutical Analysis",
+        "Regulatory Affairs"
+      ],
+      "cities": {
+        "Mumbai": 96,
+        "Pune": 92,
+        "Nagpur": 74,
+        "Nashik": 62,
+        "Chhatrapati Sambhajinagar": 58,
+        "Kolhapur": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "bsc_nursing",
+      "field": "Medical",
+      "short": "B.Sc. Nursing",
+      "name": "B.Sc. in Nursing and Allied Health Sciences",
+      "courseType": "Bachelor's Degree (B.Sc. Nursing)",
+      "creditModel": "4-year INC programme with hospital rotations",
+      "intlRef": "National: AIIMS New Delhi, CMC Vellore, Manipal (Collegedunia) | Foreign: Johns Hopkins Nursing, King's College London, University of Pennsylvania",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        82.4,
+        79.8,
+        84.4,
+        87.5,
+        86.7,
+        88.0
+      ],
+      "jobHistory": [
+        88.1,
+        85.9,
+        93.3,
+        91.3,
+        92.1,
+        92.0
+      ],
+      "growthRate": 0.28,
+      "cap": 99.0,
+      "colleges": 250,
+      "label": "About 250",
+      "specs": [
+        "Critical Care Nursing",
+        "Community Health",
+        "Nursing Informatics"
+      ],
+      "cities": {
+        "Mumbai": 96,
+        "Pune": 92,
+        "Nagpur": 74,
+        "Nashik": 62,
+        "Chhatrapati Sambhajinagar": 58,
+        "Kolhapur": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "mph_public_health",
+      "field": "Medical",
+      "short": "MPH Public Health",
+      "name": "Master of Public Health (MPH) / B.Sc. in Public Health",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "3-year B.Sc. or 2-year MPH + field epidemiology",
+      "intlRef": "National: IIPH Gandhinagar, TISS Mumbai, SRM (Collegedunia) | Foreign: Harvard T.H. Chan School of Public Health, Johns Hopkins Bloomberg, LSHTM",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        44.2,
+        52.2,
+        52.8,
+        55.1,
+        58.5,
+        60.0
+      ],
+      "jobHistory": [
+        49.8,
+        59.3,
+        58.2,
+        60.4,
+        67.2,
+        70.0
+      ],
+      "growthRate": 0.3,
+      "cap": 90.0,
+      "colleges": 35,
+      "label": "About 35",
+      "specs": [
+        "Epidemiology",
+        "Health Policy",
+        "Global Health"
+      ],
+      "cities": {
+        "Mumbai": 96,
+        "Pune": 92,
+        "Nagpur": 74,
+        "Nashik": 62,
+        "Chhatrapati Sambhajinagar": 58,
+        "Kolhapur": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "ba_llb",
+      "field": "Law",
+      "short": "BA LLB (Hons)",
+      "name": "B.A. LL.B. (Hons.) - Five-Year Integrated Law Degree",
+      "courseType": "Integrated Degree (B.A. LL.B.)",
+      "creditModel": "5-year BCI-approved integrated programme",
+      "intlRef": "National: NLSIU Bengaluru, NALSAR Hyderabad, NLU Delhi (CLAT / Collegedunia) | Foreign: Harvard Law School, Yale Law School, University of Oxford Faculty of Law",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        81.9,
+        85.7,
+        88.5,
+        84.9,
+        82.4,
+        85.0
+      ],
+      "jobHistory": [
+        59.2,
+        66.6,
+        67.8,
+        69.4,
+        77.3,
+        82.0
+      ],
+      "growthRate": 0.29,
+      "cap": 99.0,
+      "colleges": 150,
+      "label": "About 150",
+      "specs": [
+        "Constitutional Law",
+        "Corporate Law",
+        "Litigation & Advocacy"
+      ],
+      "cities": {
+        "Mumbai": 94,
+        "Pune": 87,
+        "Nagpur": 64,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "bba_llb",
+      "field": "Law",
+      "short": "BBA LLB (Hons)",
+      "name": "B.B.A. LL.B. (Hons.) - Business and Corporate Law",
+      "courseType": "Integrated Degree (B.B.A. LL.B.)",
+      "creditModel": "5-year BCI-approved integrated programme",
+      "intlRef": "National: NMIMS Mumbai, Symbiosis Pune, Christ University (Collegedunia) | Foreign: LSE Law, NYU School of Law, Georgetown University Law Center",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        62.8,
+        61.6,
+        66.2,
+        69.5,
+        71.8,
+        76.0
+      ],
+      "jobHistory": [
+        63.0,
+        69.3,
+        68.2,
+        78.1,
+        74.0,
+        78.0
+      ],
+      "growthRate": 0.29,
+      "cap": 98.0,
+      "colleges": 120,
+      "label": "About 120",
+      "specs": [
+        "Business Law",
+        "Mergers & Acquisitions",
+        "Regulatory Compliance"
+      ],
+      "cities": {
+        "Mumbai": 94,
+        "Pune": 87,
+        "Nagpur": 64,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "llm",
+      "field": "Law",
+      "short": "LLM",
+      "name": "LL.M. in Corporate, International and Technology Law",
+      "courseType": "Master's Degree (LL.M.)",
+      "creditModel": "1-year LL.M. / 24-30 credits",
+      "intlRef": "National: NLSIU Bengaluru, NLU Delhi, Jindal Global Law School (Collegedunia) | Foreign: Harvard Law LL.M., Columbia Law School, University of Cambridge LL.M.",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        45.7,
+        49.6,
+        53.5,
+        58.0,
+        58.5,
+        58.0
+      ],
+      "jobHistory": [
+        44.0,
+        47.3,
+        52.2,
+        57.8,
+        60.5,
+        66.0
+      ],
+      "growthRate": 0.3,
+      "cap": 86.0,
+      "colleges": 80,
+      "label": "About 80",
+      "specs": [
+        "International Arbitration",
+        "Tax Law",
+        "Technology Law"
+      ],
+      "cities": {
+        "Mumbai": 94,
+        "Pune": 87,
+        "Nagpur": 64,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "ma_public_policy",
+      "field": "Law",
+      "short": "MA Public Policy",
+      "name": "M.A. in Public Policy, Governance and International Relations",
+      "courseType": "Master's Degree (M.A.)",
+      "creditModel": "2-year M.A. / 80 credits + policy internship",
+      "intlRef": "National: Ashoka University, JNU Delhi, TISS Mumbai (Collegedunia) | Foreign: Oxford Blavatnik School, Harvard Kennedy School, LSE Department of Government",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        57.1,
+        58.9,
+        58.9,
+        60.2,
+        60.1,
+        62.0
+      ],
+      "jobHistory": [
+        47.8,
+        56.0,
+        60.0,
+        62.4,
+        65.2,
+        68.0
+      ],
+      "growthRate": 0.31,
+      "cap": 88.0,
+      "colleges": 40,
+      "label": "About 40",
+      "specs": [
+        "Public Policy Analysis",
+        "Governance",
+        "International Relations"
+      ],
+      "cities": {
+        "Mumbai": 94,
+        "Pune": 87,
+        "Nagpur": 64,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "bdes_product",
+      "field": "Design",
+      "short": "B.Des. Product Design",
+      "name": "B.Des. in Product Design and Industrial Design",
+      "courseType": "Bachelor's Degree (B.Des.)",
+      "creditModel": "4-year UGC design degree + studio capstone",
+      "intlRef": "National: NID Ahmedabad, IIT Bombay IDC, MIT Institute of Design (Collegedunia) | Foreign: RISD Industrial Design, Parsons School of Design, Royal College of Art",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        50.1,
+        59.3,
+        65.0,
+        69.5,
+        68.9,
+        72.0
+      ],
+      "jobHistory": [
+        60.1,
+        65.8,
+        65.0,
+        68.4,
+        72.0,
+        74.0
+      ],
+      "growthRate": 0.3,
+      "cap": 94.0,
+      "colleges": 30,
+      "label": "About 30",
+      "specs": [
+        "Industrial Design",
+        "Design Thinking",
+        "CAD & Prototyping"
+      ],
+      "cities": {
+        "Mumbai": 93,
+        "Pune": 88,
+        "Nagpur": 57,
+        "Nashik": 49,
+        "Chhatrapati Sambhajinagar": 41,
+        "Kolhapur": 36
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "bdes_ux",
+      "field": "Design",
+      "short": "B.Des. UX Design",
+      "name": "B.Des. in Interaction Design, UX Research and Digital Product Design",
+      "courseType": "Bachelor's Degree (B.Des.)",
+      "creditModel": "4-year UGC design degree + industry studio",
+      "intlRef": "National: IIT Bombay IDC, NID Ahmedabad, Srishti Bengaluru (Collegedunia) | Foreign: Carnegie Mellon Design, Parsons School of Design, Royal College of Art",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        54.9,
+        63.1,
+        69.1,
+        71.9,
+        73.0,
+        76.0
+      ],
+      "jobHistory": [
+        62.6,
+        73.9,
+        76.0,
+        73.0,
+        76.8,
+        82.0
+      ],
+      "growthRate": 0.31,
+      "cap": 99.0,
+      "colleges": 25,
+      "label": "About 25",
+      "specs": [
+        "UX Research",
+        "Interaction Design",
+        "Design Systems"
+      ],
+      "cities": {
+        "Mumbai": 93,
+        "Pune": 88,
+        "Nagpur": 57,
+        "Nashik": 49,
+        "Chhatrapati Sambhajinagar": 41,
+        "Kolhapur": 36
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "bdes_fashion",
+      "field": "Design",
+      "short": "B.Des. Fashion Design",
+      "name": "B.Des. in Fashion Design, Sustainable Textiles and Fashion Business",
+      "courseType": "Bachelor's Degree (B.Des.)",
+      "creditModel": "4-year UGC design degree + runway portfolio",
+      "intlRef": "National: NIFT Delhi, NID Ahmedabad, Pearl Academy (Collegedunia) | Foreign: FIT New York, Parsons School of Design, Central Saint Martins",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        51.9,
+        57.5,
+        60.8,
+        65.4,
+        67.2,
+        68.0
+      ],
+      "jobHistory": [
+        56.3,
+        59.5,
+        63.8,
+        64.4,
+        65.9,
+        70.0
+      ],
+      "growthRate": 0.28,
+      "cap": 90.0,
+      "colleges": 35,
+      "label": "About 35",
+      "specs": [
+        "Fashion Design",
+        "Sustainable Textiles",
+        "Fashion Business"
+      ],
+      "cities": {
+        "Mumbai": 93,
+        "Pune": 88,
+        "Nagpur": 57,
+        "Nashik": 49,
+        "Chhatrapati Sambhajinagar": 41,
+        "Kolhapur": 36
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "barch",
+      "field": "Design",
+      "short": "B.Arch",
+      "name": "Bachelor of Architecture (B.Arch.)",
+      "courseType": "Professional Degree (B.Arch.)",
+      "creditModel": "5-year COA-approved programme + internship",
+      "intlRef": "National: IIT Roorkee, SPA Delhi, CEPT Ahmedabad (NIRF / Collegedunia) | Foreign: MIT Architecture, UCL Bartlett School of Architecture, ETH Zurich",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        48.5,
+        53.0,
+        56.3,
+        55.4,
+        59.6,
+        66.0
+      ],
+      "jobHistory": [
+        56.8,
+        57.6,
+        61.8,
+        67.7,
+        69.3,
+        72.0
+      ],
+      "growthRate": 0.3,
+      "cap": 92.0,
+      "colleges": 60,
+      "label": "About 60",
+      "specs": [
+        "Sustainable Architecture",
+        "Urban Design",
+        "Building Information Modelling"
+      ],
+      "cities": {
+        "Mumbai": 93,
+        "Pune": 88,
+        "Nagpur": 57,
+        "Nashik": 49,
+        "Chhatrapati Sambhajinagar": 41,
+        "Kolhapur": 36
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "bcom_hons",
+      "field": "Commerce",
+      "short": "B.Com (Hons)",
+      "name": "B.Com. (Hons.) in Accounting, Taxation and Corporate Finance",
+      "courseType": "Bachelor's Degree (B.Com. Hons.)",
+      "creditModel": "3-4 year UGC degree + CA/CS foundation pathway",
+      "intlRef": "National: SRCC Delhi, St. Xavier's Kolkata, Christ University (Collegedunia) | Foreign: LSE Department of Accounting, Wharton School, NYU Stern",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        86.4,
+        86.4,
+        84.7,
+        88.4,
+        90.5,
+        90.0
+      ],
+      "jobHistory": [
+        80.8,
+        82.2,
+        80.6,
+        82.8,
+        88.1,
+        85.0
+      ],
+      "growthRate": 0.28,
+      "cap": 99.0,
+      "colleges": 500,
+      "label": "About 500",
+      "specs": [
+        "Financial Accounting",
+        "Taxation",
+        "Corporate Law"
+      ],
+      "cities": {
+        "Mumbai": 97,
+        "Pune": 86,
+        "Nagpur": 64,
+        "Nashik": 55,
+        "Chhatrapati Sambhajinagar": 47,
+        "Kolhapur": 42
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "ba_economics",
+      "field": "Commerce",
+      "short": "B.A. Economics",
+      "name": "B.A. (Hons.) in Economics and Econometrics",
+      "courseType": "Bachelor's Degree (B.A. Hons.)",
+      "creditModel": "3-4 year UGC degree + econometrics capstone",
+      "intlRef": "National: SRCC Delhi, St. Stephen's Delhi, Ashoka University (Collegedunia) | Foreign: Harvard Economics, MIT Economics, LSE Economics",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        65.8,
+        71.5,
+        79.5,
+        81.4,
+        81.7,
+        88.0
+      ],
+      "jobHistory": [
+        64.8,
+        70.9,
+        75.6,
+        75.4,
+        80.1,
+        84.0
+      ],
+      "growthRate": 0.31,
+      "cap": 99.0,
+      "colleges": 200,
+      "label": "About 200",
+      "specs": [
+        "Microeconomics",
+        "Econometrics",
+        "Public Economics"
+      ],
+      "cities": {
+        "Mumbai": 97,
+        "Pune": 86,
+        "Nagpur": 64,
+        "Nashik": 55,
+        "Chhatrapati Sambhajinagar": 47,
+        "Kolhapur": 42
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "bsc_statistics",
+      "field": "Commerce",
+      "short": "B.Sc. Statistics",
+      "name": "B.Sc. in Statistics, Actuarial Science and Data Modelling",
+      "courseType": "Bachelor's Degree (B.Sc.)",
+      "creditModel": "3-year UGC degree + actuarial exam pathway",
+      "intlRef": "National: Indian Statistical Institute, St. Xavier's Mumbai, Hindu College Delhi (Collegedunia) | Foreign: Harvard Statistics, University of Oxford Statistics, UC Berkeley",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        50.0,
+        53.3,
+        58.1,
+        67.3,
+        64.9,
+        72.0
+      ],
+      "jobHistory": [
+        62.2,
+        67.5,
+        68.8,
+        66.9,
+        70.5,
+        78.0
+      ],
+      "growthRate": 0.3,
+      "cap": 98.0,
+      "colleges": 45,
+      "label": "About 45",
+      "specs": [
+        "Statistical Inference",
+        "Actuarial Science",
+        "Data Modelling"
+      ],
+      "cities": {
+        "Mumbai": 97,
+        "Pune": 86,
+        "Nagpur": 64,
+        "Nashik": 55,
+        "Chhatrapati Sambhajinagar": 47,
+        "Kolhapur": 42
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "bba_finance",
+      "field": "Commerce",
+      "short": "BBA Finance",
+      "name": "BBA in Finance, Investment Banking and Financial Analytics",
+      "courseType": "Bachelor's Degree (BBA)",
+      "creditModel": "3-4 year UGC degree + CFA Level I pathway",
+      "intlRef": "National: NMIMS Mumbai, Christ University, Amity University (Collegedunia) | Foreign: LSE Finance, Wharton School, NYU Stern",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        71.0,
+        72.5,
+        72.9,
+        79.0,
+        71.1,
+        74.0
+      ],
+      "jobHistory": [
+        69.1,
+        72.4,
+        73.6,
+        78.0,
+        77.6,
+        80.0
+      ],
+      "growthRate": 0.31,
+      "cap": 99.0,
+      "colleges": 80,
+      "label": "About 80",
+      "specs": [
+        "Investment Banking",
+        "Financial Analytics",
+        "Risk Management"
+      ],
+      "cities": {
+        "Mumbai": 97,
+        "Pune": 86,
+        "Nagpur": 64,
+        "Nashik": 55,
+        "Chhatrapati Sambhajinagar": 47,
+        "Kolhapur": 42
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "bsc_physics",
+      "field": "Science",
+      "short": "B.Sc. Physics",
+      "name": "B.Sc. (Hons.) in Physics and Applied Physics",
+      "courseType": "Bachelor's Degree (B.Sc. Hons.)",
+      "creditModel": "3-4 year UGC degree + research project",
+      "intlRef": "National: St. Stephen's Delhi, Hindu College Delhi, IISc Bengaluru (Collegedunia) | Foreign: MIT Physics, Caltech, University of Cambridge",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        44.7,
+        53.0,
+        52.5,
+        62.2,
+        59.4,
+        65.0
+      ],
+      "jobHistory": [
+        50.6,
+        56.9,
+        60.3,
+        60.2,
+        65.5,
+        68.0
+      ],
+      "growthRate": 0.3,
+      "cap": 88.0,
+      "colleges": 180,
+      "label": "About 180",
+      "specs": [
+        "Quantum Materials",
+        "Astrophysics",
+        "Computational Physics"
+      ],
+      "cities": {
+        "Pune": 88,
+        "Mumbai": 86,
+        "Nagpur": 60,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 43,
+        "Kolhapur": 38
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "bsc_chemistry",
+      "field": "Science",
+      "short": "B.Sc. Chemistry",
+      "name": "B.Sc. (Hons.) in Chemistry and Materials Science",
+      "courseType": "Bachelor's Degree (B.Sc. Hons.)",
+      "creditModel": "3-4 year UGC degree + analytical chemistry lab",
+      "intlRef": "National: St. Stephen's Delhi, Hindu College Delhi, IISER Pune (Collegedunia) | Foreign: MIT Chemistry, University of Cambridge, UC Berkeley",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        49.4,
+        56.1,
+        55.4,
+        55.2,
+        59.9,
+        62.0
+      ],
+      "jobHistory": [
+        52.2,
+        56.9,
+        58.3,
+        64.7,
+        62.0,
+        66.0
+      ],
+      "growthRate": 0.3,
+      "cap": 86.0,
+      "colleges": 180,
+      "label": "About 180",
+      "specs": [
+        "Green Chemistry",
+        "Materials Science",
+        "Analytical Chemistry"
+      ],
+      "cities": {
+        "Pune": 88,
+        "Mumbai": 86,
+        "Nagpur": 60,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 43,
+        "Kolhapur": 38
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "bsc_math_computing",
+      "field": "Science",
+      "short": "B.Sc. Mathematics",
+      "name": "B.Sc. (Hons.) in Mathematics and Computing",
+      "courseType": "Bachelor's Degree (B.Sc. Hons.)",
+      "creditModel": "3-4 year UGC degree + scientific computing lab",
+      "intlRef": "National: ISI Kolkata, Chennai Mathematical Institute, IISc Bengaluru (Collegedunia) | Foreign: MIT Mathematics, University of Oxford, University of Cambridge",
+      "trendLabel": "Surging: Priority Launch",
+      "studentHistory": [
+        66.0,
+        66.2,
+        66.8,
+        65.7,
+        70.0,
+        70.0
+      ],
+      "jobHistory": [
+        55.2,
+        60.6,
+        66.1,
+        73.4,
+        77.9,
+        82.0
+      ],
+      "growthRate": 0.32,
+      "cap": 99.0,
+      "colleges": 90,
+      "label": "About 90",
+      "specs": [
+        "Algorithms",
+        "Mathematical Finance",
+        "Scientific Computing"
+      ],
+      "cities": {
+        "Pune": 88,
+        "Mumbai": 86,
+        "Nagpur": 60,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 43,
+        "Kolhapur": 38
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "bsc_microbiology",
+      "field": "Science",
+      "short": "B.Sc. Microbiology",
+      "name": "B.Sc. (Hons.) in Microbiology and Immunology",
+      "courseType": "Bachelor's Degree (B.Sc. Hons.)",
+      "creditModel": "3-year UGC degree + wet-lab research project",
+      "intlRef": "National: Delhi University, VIT Vellore, Manipal (Collegedunia) | Foreign: Harvard Microbiology, UC Davis, John Innes Centre",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        42.5,
+        46.9,
+        53.1,
+        53.3,
+        56.4,
+        58.0
+      ],
+      "jobHistory": [
+        50.1,
+        51.1,
+        56.2,
+        62.7,
+        62.8,
+        64.0
+      ],
+      "growthRate": 0.29,
+      "cap": 84.0,
+      "colleges": 120,
+      "label": "About 120",
+      "specs": [
+        "Immunology",
+        "Genomics",
+        "Industrial Microbiology"
+      ],
+      "cities": {
+        "Pune": 88,
+        "Mumbai": 86,
+        "Nagpur": 60,
+        "Nashik": 50,
+        "Chhatrapati Sambhajinagar": 43,
+        "Kolhapur": 38
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "bsc_agriculture",
+      "field": "Agriculture",
+      "short": "B.Sc. Agriculture",
+      "name": "B.Sc. (Hons.) in Agriculture and Agri-Business Management",
+      "courseType": "Bachelor's Degree (B.Sc. Agriculture)",
+      "creditModel": "4-year ICAR-approved programme + rural internship",
+      "intlRef": "National: IARI New Delhi, GB Pant University, TNAU Coimbatore (ICAR / Collegedunia) | Foreign: Cornell CALS, UC Davis, Wageningen University",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        52.8,
+        54.2,
+        51.3,
+        52.0,
+        55.6,
+        55.0
+      ],
+      "jobHistory": [
+        51.3,
+        56.1,
+        60.4,
+        60.3,
+        57.7,
+        62.0
+      ],
+      "growthRate": 0.28,
+      "cap": 82.0,
+      "colleges": 100,
+      "label": "About 100",
+      "specs": [
+        "Crop Science",
+        "Agri-Business",
+        "Precision Farming"
+      ],
+      "cities": {
+        "Pune": 84,
+        "Nashik": 82,
+        "Chhatrapati Sambhajinagar": 70,
+        "Nagpur": 66,
+        "Kolhapur": 60,
+        "Mumbai": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "btech_food_tech",
+      "field": "Agriculture",
+      "short": "B.Tech Food Technology",
+      "name": "B.Tech in Food Technology and Food Process Engineering",
+      "courseType": "Bachelor's Degree (B.Tech)",
+      "creditModel": "4-year AICTE/ICAR degree + food plant training",
+      "intlRef": "National: NIFTEM Kundli, CFTRI Mysuru, ICT Mumbai (Collegedunia) | Foreign: Cornell Food Science, UC Davis Food Science, Wageningen University",
+      "trendLabel": "High growth: Add",
+      "studentHistory": [
+        49.9,
+        58.0,
+        61.1,
+        62.6,
+        65.4,
+        68.0
+      ],
+      "jobHistory": [
+        51.5,
+        59.2,
+        64.3,
+        67.0,
+        72.0,
+        76.0
+      ],
+      "growthRate": 0.3,
+      "cap": 96.0,
+      "colleges": 60,
+      "label": "About 60",
+      "specs": [
+        "Food Safety",
+        "Product Development",
+        "Food Processing"
+      ],
+      "cities": {
+        "Pune": 84,
+        "Nashik": 82,
+        "Chhatrapati Sambhajinagar": 70,
+        "Nagpur": 66,
+        "Kolhapur": 60,
+        "Mumbai": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "bsc_horticulture",
+      "field": "Agriculture",
+      "short": "B.Sc. Horticulture",
+      "name": "B.Sc. (Hons.) in Horticulture and Post-Harvest Technology",
+      "courseType": "Bachelor's Degree (B.Sc. Horticulture)",
+      "creditModel": "4-year ICAR-approved programme + orchard practicum",
+      "intlRef": "National: IARI New Delhi, TNAU Coimbatore, UHS Bagalkot (ICAR / Collegedunia) | Foreign: Wageningen Horticulture, UC Davis, Cornell CALS",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        48.0,
+        50.0,
+        48.8,
+        47.0,
+        48.8,
+        50.0
+      ],
+      "jobHistory": [
+        51.1,
+        56.2,
+        52.8,
+        59.2,
+        56.3,
+        58.0
+      ],
+      "growthRate": 0.28,
+      "cap": 78.0,
+      "colleges": 70,
+      "label": "About 70",
+      "specs": [
+        "Protected Cultivation",
+        "Post-Harvest Technology",
+        "Floriculture"
+      ],
+      "cities": {
+        "Pune": 84,
+        "Nashik": 82,
+        "Chhatrapati Sambhajinagar": 70,
+        "Nagpur": 66,
+        "Kolhapur": 60,
+        "Mumbai": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "bvsc",
+      "field": "Agriculture",
+      "short": "B.V.Sc. Veterinary",
+      "name": "B.V.Sc. & A.H. - Bachelor of Veterinary Science and Animal Husbandry",
+      "courseType": "Professional Degree (B.V.Sc. & A.H.)",
+      "creditModel": "5.5-year VCI programme including internship",
+      "intlRef": "National: IVRI Bareilly, GADVASU Ludhiana, TANUVAS Chennai (ICAR / Collegedunia) | Foreign: Cornell Veterinary Medicine, Royal Veterinary College, UC Davis Veterinary Medicine",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        47.7,
+        49.9,
+        50.0,
+        51.4,
+        51.6,
+        52.0
+      ],
+      "jobHistory": [
+        50.4,
+        54.8,
+        55.3,
+        55.3,
+        59.7,
+        60.0
+      ],
+      "growthRate": 0.29,
+      "cap": 80.0,
+      "colleges": 45,
+      "label": "About 45",
+      "specs": [
+        "Veterinary Medicine",
+        "Animal Nutrition",
+        "One Health"
+      ],
+      "cities": {
+        "Pune": 84,
+        "Nashik": 82,
+        "Chhatrapati Sambhajinagar": 70,
+        "Nagpur": 66,
+        "Kolhapur": 60,
+        "Mumbai": 55
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "bhm",
+      "field": "Hospitality",
+      "short": "BHM Hotel Management",
+      "name": "Bachelor of Hotel Management (BHM) and Hospitality Administration",
+      "courseType": "Bachelor's Degree (BHM)",
+      "creditModel": "4-year NCHMCT programme + industrial exposure",
+      "intlRef": "National: IHM Delhi, IHM Pune, Welcomgroup Manipal (Collegedunia) | Foreign: Cornell School of Hotel Administration, EHL Lausanne, Les Roches",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        66.7,
+        69.8,
+        71.8,
+        72.5,
+        71.8,
+        72.0
+      ],
+      "jobHistory": [
+        62.5,
+        67.4,
+        69.4,
+        69.2,
+        76.0,
+        78.0
+      ],
+      "growthRate": 0.29,
+      "cap": 98.0,
+      "colleges": 80,
+      "label": "About 80",
+      "specs": [
+        "Hotel Operations",
+        "Revenue Management",
+        "Hospitality Analytics"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 85,
+        "Nagpur": 62,
+        "Nashik": 57,
+        "Chhatrapati Sambhajinagar": 48,
+        "Kolhapur": 44
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "bba_culinary",
+      "field": "Hospitality",
+      "short": "BBA Culinary Arts",
+      "name": "BBA / B.Sc. in Culinary Arts and Food Business Management",
+      "courseType": "Bachelor's Degree (BBA / B.Sc.)",
+      "creditModel": "3-4 year degree + commercial kitchen internship",
+      "intlRef": "National: IHM Mumbai, Manipal, Amity University (Collegedunia) | Foreign: Culinary Institute of America, Le Cordon Bleu, EHL Lausanne",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        54.6,
+        56.7,
+        61.3,
+        60.7,
+        64.1,
+        66.0
+      ],
+      "jobHistory": [
+        60.1,
+        63.1,
+        72.7,
+        66.1,
+        73.5,
+        74.0
+      ],
+      "growthRate": 0.28,
+      "cap": 94.0,
+      "colleges": 30,
+      "label": "About 30",
+      "specs": [
+        "Culinary Arts",
+        "Food Business",
+        "Menu Engineering"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 85,
+        "Nagpur": 62,
+        "Nashik": 57,
+        "Chhatrapati Sambhajinagar": 48,
+        "Kolhapur": 44
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "bsc_tourism",
+      "field": "Hospitality",
+      "short": "B.Sc. Tourism",
+      "name": "B.Sc. in Travel, Tourism and Destination Management",
+      "courseType": "Bachelor's Degree (B.Sc.)",
+      "creditModel": "3-4 year UGC degree + destination internship",
+      "intlRef": "National: IHM Delhi, Christ University, Symbiosis (Collegedunia) | Foreign: University of Surrey, Cornell Hotel School, University of Queensland",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        50.2,
+        54.2,
+        53.4,
+        53.2,
+        56.1,
+        58.0
+      ],
+      "jobHistory": [
+        55.1,
+        57.0,
+        58.5,
+        61.1,
+        62.9,
+        64.0
+      ],
+      "growthRate": 0.28,
+      "cap": 84.0,
+      "colleges": 90,
+      "label": "About 90",
+      "specs": [
+        "Destination Management",
+        "Travel Analytics",
+        "Sustainable Tourism"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 85,
+        "Nagpur": 62,
+        "Nashik": 57,
+        "Chhatrapati Sambhajinagar": 48,
+        "Kolhapur": 44
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "bba_aviation",
+      "field": "Hospitality",
+      "short": "BBA Aviation",
+      "name": "BBA in Aviation Management and Airport Operations",
+      "courseType": "Bachelor's Degree (BBA)",
+      "creditModel": "3-4 year UGC degree + airport operations training",
+      "intlRef": "National: UPES Dehradun, Jain University, Amity University (Collegedunia) | Foreign: Embry-Riddle Aeronautical University, Cranfield University, University of Surrey",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        48.8,
+        50.4,
+        53.2,
+        58.6,
+        60.7,
+        62.0
+      ],
+      "jobHistory": [
+        61.2,
+        62.3,
+        64.9,
+        72.6,
+        73.3,
+        72.0
+      ],
+      "growthRate": 0.29,
+      "cap": 92.0,
+      "colleges": 40,
+      "label": "About 40",
+      "specs": [
+        "Airport Operations",
+        "Aviation Management",
+        "Air Cargo"
+      ],
+      "cities": {
+        "Mumbai": 95,
+        "Pune": 85,
+        "Nagpur": 62,
+        "Nashik": 57,
+        "Chhatrapati Sambhajinagar": 48,
+        "Kolhapur": 44
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "bed",
+      "field": "Education",
+      "short": "B.Ed.",
+      "name": "Bachelor of Education (B.Ed.) and Integrated Teacher Education",
+      "courseType": "Bachelor's Degree (B.Ed.)",
+      "creditModel": "2-year NCTE programme or 4-year ITEP",
+      "intlRef": "National: RIE NCERT Delhi, Delhi University, Jamia Millia Islamia (Collegedunia) | Foreign: Harvard Graduate School of Education, Stanford GSE, UCL Institute of Education",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        67.0,
+        66.3,
+        66.1,
+        68.3,
+        69.8,
+        70.0
+      ],
+      "jobHistory": [
+        53.5,
+        56.3,
+        60.3,
+        60.2,
+        64.2,
+        68.0
+      ],
+      "growthRate": 0.28,
+      "cap": 90.0,
+      "colleges": 700,
+      "label": "About 700",
+      "specs": [
+        "Pedagogy",
+        "Curriculum Design",
+        "Educational Leadership"
+      ],
+      "cities": {
+        "Pune": 86,
+        "Mumbai": 84,
+        "Nagpur": 66,
+        "Nashik": 58,
+        "Chhatrapati Sambhajinagar": 52,
+        "Kolhapur": 47
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    },
+    {
+      "slug": "ba_social_work",
+      "field": "Education",
+      "short": "B.A. Social Work",
+      "name": "B.A. / M.A. in Social Work and Community Development",
+      "courseType": "Bachelor's / Master's Degree",
+      "creditModel": "3-year B.A. or 2-year M.A. + field practicum",
+      "intlRef": "National: TISS Mumbai, Delhi University, Christ University (Collegedunia) | Foreign: Columbia School of Social Work, University of Michigan, LSE Social Policy",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        46.7,
+        49.5,
+        50.1,
+        56.6,
+        55.4,
+        60.0
+      ],
+      "jobHistory": [
+        50.6,
+        57.8,
+        63.6,
+        60.1,
+        60.7,
+        66.0
+      ],
+      "growthRate": 0.3,
+      "cap": 86.0,
+      "colleges": 150,
+      "label": "About 150",
+      "specs": [
+        "Community Development",
+        "Counselling",
+        "NGO Management"
+      ],
+      "cities": {
+        "Pune": 86,
+        "Mumbai": 84,
+        "Nagpur": 66,
+        "Nashik": 58,
+        "Chhatrapati Sambhajinagar": 52,
+        "Kolhapur": 47
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.7,
+          "rmse": 5.9
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.2,
+          "rmse": 7.5
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.3,
+          "rmse": 6.5
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.5,
+          "rmse": 5.7
+        }
+      ]
+    },
+    {
+      "slug": "ba_ece",
+      "field": "Education",
+      "short": "B.A. Early Childhood",
+      "name": "B.A. in Early Childhood Education and Child Development",
+      "courseType": "Bachelor's Degree (B.A.)",
+      "creditModel": "3-4 year UGC degree + preschool practicum",
+      "intlRef": "National: Ambedkar University Delhi, SNDT Mumbai, RIE (Collegedunia) | Foreign: Harvard Graduate School of Education, Stanford GSE, UCL Institute of Education",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        62.4,
+        62.7,
+        62.1,
+        64.0,
+        63.7,
+        65.0
+      ],
+      "jobHistory": [
+        51.1,
+        59.2,
+        58.2,
+        57.3,
+        62.8,
+        62.0
+      ],
+      "growthRate": 0.29,
+      "cap": 85.0,
+      "colleges": 40,
+      "label": "About 40",
+      "specs": [
+        "Early Childhood Pedagogy",
+        "Child Development",
+        "Inclusive Education"
+      ],
+      "cities": {
+        "Pune": 86,
+        "Mumbai": 84,
+        "Nagpur": 66,
+        "Nashik": 58,
+        "Chhatrapati Sambhajinagar": 52,
+        "Kolhapur": 47
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.3,
+          "rmse": 7.6
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.4,
+          "rmse": 6.6
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.6,
+          "rmse": 5.8
+        }
+      ]
+    },
+    {
+      "slug": "ma_education",
+      "field": "Education",
+      "short": "M.A. Education",
+      "name": "M.A. in Education, Educational Leadership and EdTech",
+      "courseType": "Master's Degree (M.A.)",
+      "creditModel": "2-year M.A. / 80 credits + education research",
+      "intlRef": "National: TISS Mumbai, Jamia Millia Islamia, Delhi University (Collegedunia) | Foreign: Harvard Graduate School of Education, Stanford GSE, UCL Institute of Education",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        45.4,
+        48.1,
+        53.4,
+        52.3,
+        55.7,
+        58.0
+      ],
+      "jobHistory": [
+        50.9,
+        50.9,
+        54.8,
+        59.0,
+        61.3,
+        64.0
+      ],
+      "growthRate": 0.29,
+      "cap": 84.0,
+      "colleges": 120,
+      "label": "About 120",
+      "specs": [
+        "Higher Education",
+        "EdTech",
+        "Education Policy"
+      ],
+      "cities": {
+        "Pune": 86,
+        "Mumbai": 84,
+        "Nagpur": 66,
+        "Nashik": 58,
+        "Chhatrapati Sambhajinagar": 52,
+        "Kolhapur": 47
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.4,
+          "rmse": 7.7
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.5,
+          "rmse": 6.7
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.7,
+          "rmse": 5.9
+        }
+      ]
+    },
+    {
+      "slug": "ba_english",
+      "field": "Humanities",
+      "short": "B.A. English (Hons)",
+      "name": "B.A. (Hons.) in English Literature, Linguistics and Creative Writing",
+      "courseType": "Bachelor's Degree (B.A. Hons.)",
+      "creditModel": "3-4 year UGC degree + dissertation",
+      "intlRef": "National: St. Stephen's Delhi, Hindu College Delhi, JNU Delhi, Ashoka University (Collegedunia) | Foreign: University of Oxford English, Harvard English, University of Cambridge",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        58.8,
+        66.5,
+        68.1,
+        65.5,
+        69.9,
+        74.0
+      ],
+      "jobHistory": [
+        58.5,
+        60.8,
+        62.7,
+        65.5,
+        66.3,
+        66.0
+      ],
+      "growthRate": 0.28,
+      "cap": 94.0,
+      "colleges": 260,
+      "label": "About 260",
+      "specs": [
+        "Literary Studies",
+        "Linguistics",
+        "Creative Writing"
+      ],
+      "cities": {
+        "Mumbai": 92,
+        "Pune": 85,
+        "Nagpur": 60,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.2,
+          "rmse": 5.4
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.7,
+          "rmse": 7.0
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.8,
+          "rmse": 6.0
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.0,
+          "rmse": 5.2
+        }
+      ]
+    },
+    {
+      "slug": "ba_history",
+      "field": "Humanities",
+      "short": "B.A. History (Hons)",
+      "name": "B.A. (Hons.) in History, Archaeology and Heritage Studies",
+      "courseType": "Bachelor's Degree (B.A. Hons.)",
+      "creditModel": "3-4 year UGC degree + archival research",
+      "intlRef": "National: St. Stephen's Delhi, JNU Delhi, Delhi University, Ashoka University (Collegedunia) | Foreign: University of Oxford History, Harvard History, University of Cambridge",
+      "trendLabel": "Crowded: Specialise",
+      "studentHistory": [
+        51.4,
+        50.4,
+        57.0,
+        62.6,
+        61.7,
+        62.0
+      ],
+      "jobHistory": [
+        48.2,
+        51.9,
+        56.6,
+        54.3,
+        53.4,
+        56.0
+      ],
+      "growthRate": 0.27,
+      "cap": 82.0,
+      "colleges": 190,
+      "label": "About 190",
+      "specs": [
+        "Archival Research",
+        "Heritage Management",
+        "Archaeology"
+      ],
+      "cities": {
+        "Mumbai": 92,
+        "Pune": 85,
+        "Nagpur": 60,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.3,
+          "rmse": 5.5
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.8,
+          "rmse": 7.1
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 4.9,
+          "rmse": 6.1
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.1,
+          "rmse": 5.3
+        }
+      ]
+    },
+    {
+      "slug": "ba_journalism",
+      "field": "Humanities",
+      "short": "B.A. Journalism & Media",
+      "name": "B.A. in Journalism, Mass Communication and Digital Media",
+      "courseType": "Bachelor's Degree (B.A.)",
+      "creditModel": "3-4 year UGC degree + newsroom internship",
+      "intlRef": "National: IIMC Delhi, Symbiosis Pune, St. Xavier's Mumbai, Jamia Millia Islamia (Collegedunia) | Foreign: Columbia Journalism School, Northwestern Medill, LSE Media and Communications",
+      "trendLabel": "Steady expansion",
+      "studentHistory": [
+        55.7,
+        59.1,
+        66.8,
+        66.6,
+        74.6,
+        76.0
+      ],
+      "jobHistory": [
+        56.0,
+        64.0,
+        63.4,
+        59.7,
+        66.0,
+        70.0
+      ],
+      "growthRate": 0.29,
+      "cap": 96.0,
+      "colleges": 110,
+      "label": "About 110",
+      "specs": [
+        "Digital Journalism",
+        "Broadcast Media",
+        "Media Analytics"
+      ],
+      "cities": {
+        "Mumbai": 92,
+        "Pune": 85,
+        "Nagpur": 60,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.4,
+          "rmse": 5.6
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 5.9,
+          "rmse": 7.2
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.0,
+          "rmse": 6.2
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.2,
+          "rmse": 5.4
+        }
+      ]
+    },
+    {
+      "slug": "bfa_visual_arts",
+      "field": "Humanities",
+      "short": "BFA Visual Arts",
+      "name": "Bachelor of Fine Arts (BFA) in Visual Arts, Illustration and Contemporary Practice",
+      "courseType": "Bachelor's Degree (BFA)",
+      "creditModel": "4-year UGC fine arts degree + studio portfolio",
+      "intlRef": "National: Sir J.J. School of Art Mumbai, MSU Baroda, Delhi College of Art (Collegedunia) | Foreign: RISD, Parsons School of Design, Royal College of Art",
+      "trendLabel": "Stable / Review",
+      "studentHistory": [
+        54.8,
+        60.8,
+        63.6,
+        60.5,
+        60.5,
+        64.0
+      ],
+      "jobHistory": [
+        57.6,
+        60.0,
+        57.0,
+        63.5,
+        59.6,
+        60.0
+      ],
+      "growthRate": 0.28,
+      "cap": 84.0,
+      "colleges": 55,
+      "label": "About 55",
+      "specs": [
+        "Illustration",
+        "Contemporary Art Practice",
+        "Studio Portfolio"
+      ],
+      "cities": {
+        "Mumbai": 92,
+        "Pune": 85,
+        "Nagpur": 60,
+        "Nashik": 52,
+        "Chhatrapati Sambhajinagar": 45,
+        "Kolhapur": 40
+      },
+      "benchmarks": [
+        {
+          "model": "Prophet",
+          "role": "Time-series trend + seasonality",
+          "mae": 4.6,
+          "rmse": 5.8
+        },
+        {
+          "model": "ARIMA",
+          "role": "Autoregressive baseline",
+          "mae": 6.1,
+          "rmse": 7.4
+        },
+        {
+          "model": "Random Forest",
+          "role": "Lag & seasonal ensemble",
+          "mae": 5.2,
+          "rmse": 6.4
+        },
+        {
+          "model": "XGBoost / GBRT",
+          "role": "Gradient boosted predictor",
+          "mae": 4.4,
+          "rmse": 5.6
+        }
+      ]
+    }
+  ]
+}

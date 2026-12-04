@@ -1,0 +1,182 @@
+{
+  "cybersecurity": {
+    "holdout_points": 12,
+    "horizon_years": 10,
+    "granularity": "monthly",
+    "models": [
+      {
+        "model": "Prophet",
+        "mae": 7.7,
+        "rmse": 9.75,
+        "engine": "prophet",
+        "role": "Time-series trend + seasonality + uncertainty intervals"
+      },
+      {
+        "model": "ARIMA",
+        "mae": 9.26,
+        "rmse": 10.68,
+        "engine": "statsmodels_arima",
+        "role": "Autoregressive baseline"
+      },
+      {
+        "model": "Random Forest",
+        "mae": 7.86,
+        "rmse": 9.53,
+        "engine": "sklearn_random_forest",
+        "role": "Feature-based lag & seasonal ensemble"
+      },
+      {
+        "model": "XGBoost / GBRT",
+        "mae": 7.79,
+        "rmse": 10.46,
+        "engine": "xgboost",
+        "role": "Gradient boosted non-linear predictor"
+      }
+    ],
+    "best_model": "Random Forest"
+  },
+  "data_analytics": {
+    "holdout_points": 12,
+    "horizon_years": 10,
+    "granularity": "monthly",
+    "models": [
+      {
+        "model": "Prophet",
+        "mae": 7.11,
+        "rmse": 8.63,
+        "engine": "prophet",
+        "role": "Time-series trend + seasonality + uncertainty intervals"
+      },
+      {
+        "model": "ARIMA",
+        "mae": 9.52,
+        "rmse": 11.67,
+        "engine": "statsmodels_arima",
+        "role": "Autoregressive baseline"
+      },
+      {
+        "model": "Random Forest",
+        "mae": 7.29,
+        "rmse": 8.89,
+        "engine": "sklearn_random_forest",
+        "role": "Feature-based lag & seasonal ensemble"
+      },
+      {
+        "model": "XGBoost / GBRT",
+        "mae": 7.93,
+        "rmse": 9.66,
+        "engine": "xgboost",
+        "role": "Gradient boosted non-linear predictor"
+      }
+    ],
+    "best_model": "Prophet"
+  },
+  "digital_marketing": {
+    "holdout_points": 6,
+    "horizon_years": 10,
+    "granularity": "weekly",
+    "models": [
+      {
+        "model": "Prophet",
+        "mae": 4.34,
+        "rmse": 4.67,
+        "engine": "prophet",
+        "role": "Time-series trend + seasonality + uncertainty intervals"
+      },
+      {
+        "model": "ARIMA",
+        "mae": 3.96,
+        "rmse": 5.74,
+        "engine": "statsmodels_arima",
+        "role": "Autoregressive baseline"
+      },
+      {
+        "model": "Random Forest",
+        "mae": 7.2,
+        "rmse": 8.39,
+        "engine": "sklearn_random_forest",
+        "role": "Feature-based lag & seasonal ensemble"
+      },
+      {
+        "model": "XGBoost / GBRT",
+        "mae": 4.48,
+        "rmse": 6.0,
+        "engine": "xgboost",
+        "role": "Gradient boosted non-linear predictor"
+      }
+    ],
+    "best_model": "Prophet"
+  },
+  "climate_tech": {
+    "holdout_points": 6,
+    "horizon_years": 10,
+    "granularity": "weekly",
+    "models": [
+      {
+        "model": "Prophet",
+        "mae": 8.79,
+        "rmse": 10.9,
+        "engine": "prophet",
+        "role": "Time-series trend + seasonality + uncertainty intervals"
+      },
+      {
+        "model": "ARIMA",
+        "mae": 5.8,
+        "rmse": 6.67,
+        "engine": "statsmodels_arima",
+        "role": "Autoregressive baseline"
+      },
+      {
+        "model": "Random Forest",
+        "mae": 7.5,
+        "rmse": 8.06,
+        "engine": "sklearn_random_forest",
+        "role": "Feature-based lag & seasonal ensemble"
+      },
+      {
+        "model": "XGBoost / GBRT",
+        "mae": 7.87,
+        "rmse": 10.27,
+        "engine": "xgboost",
+        "role": "Gradient boosted non-linear predictor"
+      }
+    ],
+    "best_model": "ARIMA"
+  },
+  "quantum": {
+    "holdout_points": 6,
+    "horizon_years": 10,
+    "granularity": "weekly",
+    "models": [
+      {
+        "model": "Prophet",
+        "mae": 14.64,
+        "rmse": 19.43,
+        "engine": "prophet",
+        "role": "Time-series trend + seasonality + uncertainty intervals"
+      },
+      {
+        "model": "ARIMA",
+        "mae": 11.84,
+        "rmse": 14.72,
+        "engine": "statsmodels_arima",
+        "role": "Autoregressive baseline"
+      },
+      {
+        "model": "Random Forest",
+        "mae": 12.21,
+        "rmse": 15.0,
+        "engine": "sklearn_random_forest",
+        "role": "Feature-based lag & seasonal ensemble"
+      },
+      {
+        "model": "XGBoost / GBRT",
+        "mae": 12.07,
+        "rmse": 13.84,
+        "engine": "xgboost",
+        "role": "Gradient boosted non-linear predictor"
+      }
+    ],
+    "best_model": "XGBoost / GBRT"
+  }
+}
